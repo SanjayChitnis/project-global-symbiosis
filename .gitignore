@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Project Global Symbiosis Specifics
+config/anchor.json
+models/
+data/storage/
+logs/*.log
+
+# Operating System Files
+.DS_Store
+Thumbs.db

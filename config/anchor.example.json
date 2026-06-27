@@ -1,0 +1,50 @@
+{
+  "node_configuration": {
+    "node_id": "anchor-node-ind-ka-01",
+    "region_id": "IN-KA-BLR",
+    "operator_organization": "Sovereign Community Trust",
+    "sync_frequency_seconds": 300,
+    "sovereignty_threshold": 0.15,
+    "global_safety_threshold": 0.1
+  },
+  "inference_backend": {
+    "provider": "ollama",
+    "base_url": "http://localhost:11434",
+    "primary_model": "llama3.1:8b-instruct-fp16",
+    "fallback_model": "mistral:7b-instruct-v0.3",
+    "context_window_tokens": 8192
+  },
+  "civilizational_paradigms": {
+    "primary_framework": "Dharma_Vasudhaiva_Kutumbakam",
+    "complementary_frameworks": [
+      "Ubuntu",
+      "Sumak_Kawsay"
+    ],
+    "vector_weights": {
+      "universal_thriving_loka_samasta": 0.95,
+      "collective_familyhood_kutumbakam": 0.9,
+      "interconnected_identity_ubuntu": 0.85,
+      "ecological_equilibrium_kawsay": 0.92
+    }
+  },
+  "local_boundary_constraints": {
+    "ecological_debt_max_increase_pct": 5.0,
+    "communal_disruption_index_limit": 0.12,
+    "resource_hoarding_limit_ratio": 1.1,
+    "protected_assets": {
+      "sacred_ecosystem_zones": [
+        "river-basins",
+        "indigenous-groves"
+      ],
+      "essential_public_utilities": [
+        "potable-water-grids",
+        "decentralized-solar-storage"
+      ]
+    }
+  },
+  "network_handshake": {
+    "symbiosis_commons_relay_url": "https://relay.global-symbiosis.org/v1",
+    "p2p_mesh_enabled": true,
+    "max_peer_hops": 3
+  }
+}
