@@ -12,7 +12,7 @@
 
 | Wave | Status | Critiques In | Synthesis |
 |------|--------|-------------|-----------|
-| Wave 1 | 🟡 In Progress | 2 / 4–5 target | [SYNTHESIS_WAVE_1.md](docs/charter_evolution/SYNTHESIS_WAVE_1.md) *(draft)* |
+| Wave 1 | 🟡 In Progress | 4 / 4–5 target | [SYNTHESIS_WAVE_1.md](docs/charter_evolution/SYNTHESIS_WAVE_1.md) *(draft)* |
 
 ---
 
