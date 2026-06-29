@@ -91,12 +91,12 @@
 
 | Role | File | Version |
 |------|------|---------|
-| Active Critique Prompt | [`active_prompt_v2.1.md`](file:///d:/project-global-symbiosis/docs/charter_evolution/active_prompt_v2.1.md) | v2.1 |
-| Charter Baseline | [`v1_2_baseline_prompt.md`](file:///d:/project-global-symbiosis/docs/charter_evolution/v1_2_baseline_prompt.md) | v1.2 |
-| Governance Rules | [`CHARTER_OF_OPERATIONS.md`](file:///d:/project-global-symbiosis/docs/governance/CHARTER_OF_OPERATIONS.md) | v1.0 |
-| Loop Orchestration | [`LOOP.md`](file:///d:/project-global-symbiosis/LOOP.md) | v1.1 |
-| Epistemic Profiles | [`profiles.md`](file:///d:/project-global-symbiosis/docs/charter_evolution/epistemic_profiles/profiles.md) | v1.0 |
-| Dissensus Ledger | [`dissensus_ledger.md`](file:///d:/project-global-symbiosis/docs/governance/dissensus_ledger.md) | Live |
+| Active Critique Prompt | [`active_prompt_v2.1.md`](docs/charter_evolution/active_prompt_v2.1.md) | v2.1 |
+| Charter Baseline | [`v1_2_baseline_prompt.md`](docs/charter_evolution/v1_2_baseline_prompt.md) | v1.2 |
+| Governance Rules | [`CHARTER_OF_OPERATIONS.md`](docs/governance/CHARTER_OF_OPERATIONS.md) | v1.0 |
+| Loop Orchestration | [`LOOP.md`](LOOP.md) | v1.1 |
+| Epistemic Profiles | [`profiles.md`](docs/charter_evolution/epistemic_profiles/profiles.md) | v1.0 |
+| Dissensus Ledger | [`dissensus_ledger.md`](docs/governance/dissensus_ledger.md) | Live |
 
 ---
 

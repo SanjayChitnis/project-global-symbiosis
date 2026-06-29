@@ -68,5 +68,5 @@ Anekantavada is inseparable from Ahimsa (non-violence). In Jain epistemology, ep
 
 ---
 
-*Referenced in critiques:* None yet — [[file:///d:/project-global-symbiosis/docs/charter_evolution/critiques/README.md|add yours here]]
+*Referenced in critiques:* None yet — [[docs/charter_evolution/critiques/README.md|add yours here]]
 *Article stub expanded by:* Antigravity (2026-06-29)

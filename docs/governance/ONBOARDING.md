@@ -53,7 +53,7 @@ You do not need paid subscriptions to contribute. You can choose from a variety 
 
 ## 🧑‍🤝‍🧑 2. Understanding Your Human Role
 
-Check [`docs/governance/ROLES.md`](file:///d:/project-global-symbiosis/docs/governance/ROLES.md) to understand the requirements of each role. Currently, the Human roles are:
+Check [`docs/governance/ROLES.md`](docs/governance/ROLES.md) to understand the requirements of each role. Currently, the Human roles are:
 
 *   **Project Steward** (Assigned to: **Project Steward role / Human Initiator**): Oversees gates, manages releases, runs retrospective closeouts, and handles git tag promotions.
 *   **Domain Expert / Deliberation Circle Member**: Provides async depositions, evaluates tensions, participates in sortition panels, and casts Quadratic Votes (QV).
@@ -63,7 +63,7 @@ Check [`docs/governance/ROLES.md`](file:///d:/project-global-symbiosis/docs/gove
 
 ## 🌀 3. The Active Sprint Loop Tasks
 
-Every iteration is run as an Agile **Sprint** (see [`LOOP.md`](file:///d:/project-global-symbiosis/LOOP.md)). When you participate in a sprint checkpoint, your tasks are:
+Every iteration is run as an Agile **Sprint** (see [`LOOP.md`](LOOP.md)). When you participate in a sprint checkpoint, your tasks are:
 
 | Checkpoint | Human Task |
 |------------|------------|
@@ -81,10 +81,10 @@ Every iteration is run as an Agile **Sprint** (see [`LOOP.md`](file:///d:/projec
 ## 🧠 4. Grounding Your Context Before Writing
 
 Before you write critiques, proposals, or wiki pages:
-1.  Read the **Episodic State Snapshot** ([`memory/project-state.md`](file:///d:/project-global-symbiosis/memory/project-state.md)) to see current goals, active sprint tasks, and open tensions.
-2.  Consult the **Decision Registry** ([`memory/decision-registry.md`](file:///d:/project-global-symbiosis/memory/decision-registry.md)) to ensure you are not re-debating settled architectural questions.
-3.  Consult the **Failure Registry** ([`memory/failure-registry.md`](file:///d:/project-global-symbiosis/memory/failure-registry.md)) to avoid known critique or wiki anti-patterns (such as shallow universalism or false harmonization).
-4.  Browse the **Knowledge Wiki** ([`wiki/README.md`](file:///d:/project-global-symbiosis/wiki/README.md)) to align with the shared vocabulary of Indic, African, East Asian, and systemic traditions.
+1.  Read the **Episodic State Snapshot** ([`memory/project-state.md`](memory/project-state.md)) to see current goals, active sprint tasks, and open tensions.
+2.  Consult the **Decision Registry** ([`memory/decision-registry.md`](memory/decision-registry.md)) to ensure you are not re-debating settled architectural questions.
+3.  Consult the **Failure Registry** ([`memory/failure-registry.md`](memory/failure-registry.md)) to avoid known critique or wiki anti-patterns (such as shallow universalism or false harmonization).
+4.  Browse the **Knowledge Wiki** ([`wiki/README.md`](wiki/README.md)) to align with the shared vocabulary of Indic, African, East Asian, and systemic traditions.
 
 ---
 

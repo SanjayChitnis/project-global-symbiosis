@@ -4,7 +4,7 @@ description: Coordinates the Polycentric Arbitration Mesh (PAM) and manages the 
 ---
 # Dissensus Arbitration Handler Skill
 
-Use this skill when a local Anchor node, community comment, or Auditor model flags a proposal with a `blocks-consensus` tag. This skill ensures the dispute is routed, debated, and documented according to the [Charter of Operations](file:///d:/project-global-symbiosis/docs/governance/CHARTER_OF_OPERATIONS.md).
+Use this skill when a local Anchor node, community comment, or Auditor model flags a proposal with a `blocks-consensus` tag. This skill ensures the dispute is routed, debated, and documented according to the [Charter of Operations](docs/governance/CHARTER_OF_OPERATIONS.md).
 
 ## 🚀 Execution Steps
 

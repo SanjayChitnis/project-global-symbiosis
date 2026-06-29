@@ -18,15 +18,15 @@ Without the full architecture, agents repeat resolved debates, lose good ideas t
 
 | # | Type | Cognitive Role | File | Reading Time |
 |---|------|---------------|------|-------------|
-| 1 | **Semantic** | Facts, concepts, traditions | [`wiki/`](file:///d:/project-global-symbiosis/wiki/README.md) | 15–30 min |
-| 2 | **Episodic** | Current state & resolved decisions | [`project-state.md`](file:///d:/project-global-symbiosis/memory/project-state.md) + [`decision-registry.md`](file:///d:/project-global-symbiosis/memory/decision-registry.md) | 7 min |
-| 3 | **Procedural** | How to act in this system | [`LOOP.md`](file:///d:/project-global-symbiosis/LOOP.md) + [`AGENTS.md`](file:///d:/project-global-symbiosis/.agents/AGENTS.md) | 10 min |
-| 4 | **Prospective** | Ideas & futures not yet ripe | [`horizon-log.md`](file:///d:/project-global-symbiosis/memory/horizon-log.md) | 5 min |
-| 5 | **Associative** | Connections between ideas | [`concept-map.md`](file:///d:/project-global-symbiosis/memory/concept-map.md) | 5 min |
-| 6 | **Affective/Ritual** | Why this matters; the living intention | [`ritual-intentions.md`](file:///d:/project-global-symbiosis/memory/ritual-intentions.md) | 5 min |
-| 7 | **Anti-memory** | What failed; what to avoid | [`failure-registry.md`](file:///d:/project-global-symbiosis/memory/failure-registry.md) | 5 min |
-| + | **Prompt Lineage** | Why the active prompt evolved | [`prompt-lineage.md`](file:///d:/project-global-symbiosis/memory/prompt-lineage.md) | 3 min |
-| + | **Human Journal** | Reviewer's living reflections | [`journal/`](file:///d:/project-global-symbiosis/memory/journal/) | As written |
+| 1 | **Semantic** | Facts, concepts, traditions | [`wiki/`](wiki/README.md) | 15–30 min |
+| 2 | **Episodic** | Current state & resolved decisions | [`project-state.md`](memory/project-state.md) + [`decision-registry.md`](memory/decision-registry.md) | 7 min |
+| 3 | **Procedural** | How to act in this system | [`LOOP.md`](LOOP.md) + [`AGENTS.md`](.agents/AGENTS.md) | 10 min |
+| 4 | **Prospective** | Ideas & futures not yet ripe | [`horizon-log.md`](memory/horizon-log.md) | 5 min |
+| 5 | **Associative** | Connections between ideas | [`concept-map.md`](memory/concept-map.md) | 5 min |
+| 6 | **Affective/Ritual** | Why this matters; the living intention | [`ritual-intentions.md`](memory/ritual-intentions.md) | 5 min |
+| 7 | **Anti-memory** | What failed; what to avoid | [`failure-registry.md`](memory/failure-registry.md) | 5 min |
+| + | **Prompt Lineage** | Why the active prompt evolved | [`prompt-lineage.md`](memory/prompt-lineage.md) | 3 min |
+| + | **Human Journal** | Reviewer's living reflections | [`journal/`](memory/journal/) | As written |
 
 ---
 

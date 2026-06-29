@@ -30,7 +30,7 @@ In standard governance systems, the goal is to move from disagreement to agreeme
 
 ## The Dissensus Protocol in This Project
 
-The [Dissensus Ledger](file:///d:/project-global-symbiosis/docs/governance/dissensus_ledger.md) records every irreconcilable tension from the critique process. Entries are **never deleted** — only extended.
+The [Dissensus Ledger](docs/governance/dissensus_ledger.md) records every irreconcilable tension from the critique process. Entries are **never deleted** — only extended.
 
 A tension enters the ledger when:
 - ≥2 models flag it as fundamental (not a wording problem)

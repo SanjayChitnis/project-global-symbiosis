@@ -74,5 +74,5 @@ The Sikh tradition emerged in the Punjab region during the Mughal Empire — a c
 
 ---
 
-*Referenced in critiques:* None yet — [[file:///d:/project-global-symbiosis/docs/charter_evolution/critiques/README.md|add yours here]]
+*Referenced in critiques:* None yet — [[docs/charter_evolution/critiques/README.md|add yours here]]
 *Article stub expanded by:* Antigravity (2026-06-29)

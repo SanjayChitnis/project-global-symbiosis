@@ -12,7 +12,7 @@
 
 | Wave | Status | Critiques In | Synthesis |
 |------|--------|-------------|-----------|
-| Wave 1 | 🟡 In Progress | 1 / 4–5 target | [SYNTHESIS_WAVE_1.md](file:///d:/project-global-symbiosis/docs/charter_evolution/SYNTHESIS_WAVE_1.md) *(draft)* |
+| Wave 1 | 🟡 In Progress | 1 / 4–5 target | [SYNTHESIS_WAVE_1.md](docs/charter_evolution/SYNTHESIS_WAVE_1.md) *(draft)* |
 
 ---
 
@@ -20,7 +20,7 @@
 
 | # | Date | Model | Focus | Profiles Invoked | Blocking Tensions | File |
 |---|------|-------|-------|-----------------|-------------------|------|
-| W1-01 | 2026-06-29 | claude-sonnet-4-6 *(orchestrator demo)* | Semantic | Western Rationalism, Ubuntu, Non-Vedic Indic, Ecological Systems, Critical Theory | 2 | [critique_20260629_105449…](file:///d:/project-global-symbiosis/docs/charter_evolution/critiques/critique_20260629_105449_claude_sonnet_4_6_semantic_v2.1.md) |
+| W1-01 | 2026-06-29 | claude-sonnet-4-6 *(orchestrator demo)* | Semantic | Western Rationalism, Ubuntu, Non-Vedic Indic, Ecological Systems, Critical Theory | 2 | [critique_20260629_105449…](docs/charter_evolution/critiques/critique_20260629_105449_claude_sonnet_4_6_semantic_v2.1.md) |
 
 ---
 
@@ -66,7 +66,7 @@ Examples:
 
 ---
 
-## Assigned Model Roles for Wave 1 (see [LOOP.md](file:///d:/project-global-symbiosis/LOOP.md) Model Roster)
+## Assigned Model Roles for Wave 1 (see [LOOP.md](LOOP.md) Model Roster)
 
 | Role | Model | Status |
 |------|-------|--------|

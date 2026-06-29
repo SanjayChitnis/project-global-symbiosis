@@ -19,5 +19,5 @@ Documented tensions from the critique process. These are preserved, not resolved
 
 1. Create a new file: `TENS-[N]-[short-name].md`
 2. Add a row to the table above
-3. Log it in the [Dissensus Ledger](file:///d:/project-global-symbiosis/docs/governance/dissensus_ledger.md)
+3. Log it in the [Dissensus Ledger](docs/governance/dissensus_ledger.md)
 4. Tag the critique file that first raised it

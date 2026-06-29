@@ -1,7 +1,7 @@
 # 🌀 Project Global Symbiosis: The Charter Evolution Loop
 ## Top-Level Agentic & Human Orchestration Pipeline (v1.0)
 
-This document defines the continuous execution loop for stress-testing, refining, and locking the Global Symbiosis Charter. It operationalizes the guidelines in [EXECUTION_ROADMAP_v1.0.md](file:///d:/project-global-symbiosis/docs/governance/EXECUTION_ROADMAP_v1.0.md) and [CHARTER_OF_OPERATIONS.md](file:///d:/project-global-symbiosis/docs/governance/CHARTER_OF_OPERATIONS.md).
+This document defines the continuous execution loop for stress-testing, refining, and locking the Global Symbiosis Charter. It operationalizes the guidelines in [EXECUTION_ROADMAP_v1.0.md](docs/governance/EXECUTION_ROADMAP_v1.0.md) and [CHARTER_OF_OPERATIONS.md](docs/governance/CHARTER_OF_OPERATIONS.md).
 
 > [!IMPORTANT]
 > **Interim Review Mandate:** Until additional external human experts are formally onboarded into the Deliberation Circle, the Human Initiator serves as the **sole reviewer and final arbiter** at each milestone gate in the loop.
@@ -13,15 +13,15 @@ This document defines the continuous execution loop for stress-testing, refining
 **The swarm is deployed by connecting this repo in an IDE and running critiques as conversations — no API keys or automation scripts needed.**
 
 ### For every agent arriving in this repo via any IDE:
-1. **Read [`docs/charter_evolution/critiques/README.md`](file:///d:/project-global-symbiosis/docs/charter_evolution/critiques/README.md)** — this is the live index showing what has been done, what is open, and which epistemic profiles are under-represented.
+1. **Read [`docs/charter_evolution/critiques/README.md`](docs/charter_evolution/critiques/README.md)** — this is the live index showing what has been done, what is open, and which epistemic profiles are under-represented.
 2. **Read all prior critiques** in `docs/charter_evolution/critiques/` chronologically before writing anything.
-3. **Load [`active_prompt_v2.1.md`](file:///d:/project-global-symbiosis/docs/charter_evolution/active_prompt_v2.1.md)** as your task specification.
+3. **Load [`active_prompt_v2.1.md`](docs/charter_evolution/active_prompt_v2.1.md)** as your task specification.
 4. **Run your critique** following the 8-section structure and fill the YAML `run_metadata` block at the top.
 5. **Save your output** as `critique_[YYYYMMDD]_[MODEL]_[FOCUS]_v2.1.md` in `docs/charter_evolution/critiques/`.
 6. **Update the critiques index** — add one row to `docs/charter_evolution/critiques/README.md`.
 7. **Open a PR** tagged for Project Steward review. Do not push directly to `main`.
 
-> See [AGENTS.md](file:///d:/project-global-symbiosis/.agents/AGENTS.md) for full quality standards and IDE neutrality rules.
+> See [AGENTS.md](.agents/AGENTS.md) for full quality standards and IDE neutrality rules.
 
 ---
 
@@ -92,7 +92,7 @@ Each execution loop is conducted as a **Sprint** focusing on a concrete mileston
 
 ## 🗺️ PHASE-TO-STEP CROSS-REFERENCE
 
-This loop operationalizes the phases defined in [EXECUTION_ROADMAP_v1.0.md](file:///d:/project-global-symbiosis/docs/governance/EXECUTION_ROADMAP_v1.0.md). Each step maps to a roadmap phase:
+This loop operationalizes the phases defined in [EXECUTION_ROADMAP_v1.0.md](docs/governance/EXECUTION_ROADMAP_v1.0.md). Each step maps to a roadmap phase:
 
 | Loop Step | ROADMAP Phase / Milestone | Key Deliverable |
 |-----------|---------------------------|-----------------|
@@ -136,7 +136,7 @@ Each critique wave requires at least **four model roles**. Assign models before 
 
 ### Step 1: Critique Wave
 * **Context Ingestion Requirement:** The executing agent must read all prior critique files in `docs/charter_evolution/critiques/` to identify previously flagged vulnerabilities and ensure the new critique builds on top of the existing debate rather than repeating it.
-* **Action:** Launch AI agents (via different IDEs or the orchestrator script) using the current [active_prompt_vX.Y.md](file:///d:/project-global-symbiosis/docs/charter_evolution/active_prompt_v2.1.md).
+* **Action:** Launch AI agents (via different IDEs or the orchestrator script) using the current [active_prompt_vX.Y.md](docs/charter_evolution/active_prompt_v2.1.md).
 * **Naming Output:** `docs/charter_evolution/critiques/critique_[YYYYMMDD]_[MODEL]_[FOCUS]_v[PROMPT_VERSION].md`.
 * **Execution Command:** `python scripts/agentic_orchestrator.py pilot --model [MODEL_NAME] --focus [FOCUS]`
 * **Human Task**: Human Initiator launches model sessions; Domain Experts check metadata formatting.
@@ -155,10 +155,10 @@ Each critique wave requires at least **four model roles**. Assign models before 
 * **Theoretical Basis:** Inspired by Talk to the City (T3C) methodology — pre-defined profiles are working hypotheses, not ground truth. The dissensus data should be allowed to suggest new ones.
 
 ### Step 3: Polycentric Arbitration (Interim Mode)
-* **Context Ingestion Requirement:** Review the historical contexts of the disputing nodes and read previous resolutions in the [dissensus_ledger.md](file:///d:/project-global-symbiosis/docs/governance/dissensus_ledger.md). Evaluate the academic or systemic precedents for the proposed compromise (e.g., checking complexity science literature on multi-scale stability).
+* **Context Ingestion Requirement:** Review the historical contexts of the disputing nodes and read previous resolutions in the [dissensus_ledger.md](docs/governance/dissensus_ledger.md). Evaluate the academic or systemic precedents for the proposed compromise (e.g., checking complexity science literature on multi-scale stability).
 * **Action:** Convoke arbitration on blocking issues.
 * **Interim Rule:** Because external experts are not yet active, the Human Initiator acts as the sole voice. Panel sortition and Quadratic Voting models are run in simulation, but final vetoes and credit weights are dictated by the Human Initiator.
-* **Dissensus Ledger:** Irreconcilable or healthy tensions (e.g., local coal use vs. global biospheric tipping point) are documented in [dissensus_ledger.md](file:///d:/project-global-symbiosis/docs/governance/dissensus_ledger.md) instead of being deleted.
+* **Dissensus Ledger:** Irreconcilable or healthy tensions (e.g., local coal use vs. global biospheric tipping point) are documented in [dissensus_ledger.md](docs/governance/dissensus_ledger.md) instead of being deleted.
 * **🚧 GATE 2 (Steward Review):** The Project Steward signs off on the arbitration results and consensus compromises.
 * **Human Task**: Domain Experts cast Quadratic votes (via depositions/interviews).
 
@@ -195,6 +195,6 @@ Each critique wave requires at least **four model roles**. Assign models before 
 When multiple developer environments (e.g., Google Antigravity, Cursor, VS Code with Copilot, Claude Code) are accessing this repository:
 1. **Never write IDE-specific settings:** Do not commit configurations to `.vscode/`, `.idea/`, or local MCP server specifications.
 2. **Synchronize via git pull:** Always execute `git pull` before starting a critique wave or arbitration run to ensure all prior critiques and logs are ingested.
-3. **Follow the Naming Conventions:** Refer to [NAMING_CONVENTIONS.md](file:///d:/project-global-symbiosis/docs/governance/NAMING_CONVENTIONS.md) for branch names and file names to prevent overwrite collisions during parallel runs.
+3. **Follow the Naming Conventions:** Refer to [NAMING_CONVENTIONS.md](docs/governance/NAMING_CONVENTIONS.md) for branch names and file names to prevent overwrite collisions during parallel runs.
 4. **Generate MANIFEST.json per run:** Every execution of `agentic_orchestrator.py pilot` must produce a `MANIFEST.json` in the critique output directory recording: `prompt_version`, `baseline_version`, `prior_critiques_ingested`, `model_id`, `epistemic_profiles_invoked`, and `timestamp`. This is the audit trail — without it, lineage is unverifiable.
 5. **Context Integrity Check:** Before ingesting prior critiques, verify they contain the 8-section structure defined in `active_prompt_v2.1.md`. Malformed critiques must be flagged and excluded from aggregation to prevent cascade bias.

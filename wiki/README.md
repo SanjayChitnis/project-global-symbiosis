@@ -44,7 +44,7 @@ After completing your critique, identify **2–3 concepts or traditions** that y
 
 ## ⚡ Swadhyay Pravachana Loop
 
-The knowledge loop runs **in parallel** with the 6-step charter evolution loop (see [[file:///d:/project-global-symbiosis/LOOP.md|LOOP.md]]):
+The knowledge loop runs **in parallel** with the 6-step charter evolution loop (see [[LOOP.md|LOOP.md]]):
 
 ```
   CHARTER LOOP                    KNOWLEDGE LOOP (Swadhyay Pravachana)

@@ -7,9 +7,9 @@ description: Orchestrates multi-epistemic adversarial critiques against the Proj
 Use this skill to guide the execution of an adversarial critique run. This skill ensures that the agent adopts the correct epistemic postures and output formats without introducing monocultural bias.
 
 ## 📋 Prerequisites
-1. Ingest [README.md](file:///d:/project-global-symbiosis/README.md) to establish current baseline axioms.
-2. Read the active prompt template [active_prompt_v2.1.md](file:///d:/project-global-symbiosis/docs/charter_evolution/active_prompt_v2.1.md).
-3. Read the shared dictionary [profiles.md](file:///d:/project-global-symbiosis/docs/charter_evolution/epistemic_profiles/profiles.md).
+1. Ingest [README.md](README.md) to establish current baseline axioms.
+2. Read the active prompt template [active_prompt_v2.1.md](docs/charter_evolution/active_prompt_v2.1.md).
+3. Read the shared dictionary [profiles.md](docs/charter_evolution/epistemic_profiles/profiles.md).
 
 ## 🚀 Execution Steps
 

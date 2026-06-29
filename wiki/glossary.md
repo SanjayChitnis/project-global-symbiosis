@@ -18,7 +18,7 @@ Terms used across critiques, governance documents, and wiki articles. Alphabetic
 
 **Bodhisattva** — (Mahayana Buddhism) One who commits to working for the liberation of all sentient beings before their own. Civilizational commitment archetype. See [[traditions/buddhism-zen|Buddhism article]].
 
-**Charter** — The 5-pillar document being stress-tested in Phase 1. Currently at v1.2. See [[file:///d:/project-global-symbiosis/docs/charter_evolution/v1_2_baseline_prompt.md|v1_2_baseline_prompt.md]].
+**Charter** — The 5-pillar document being stress-tested in Phase 1. Currently at v1.2. See [[docs/charter_evolution/v1_2_baseline_prompt.md|v1_2_baseline_prompt.md]].
 
 **Cognitive Liberty** — The right to self-directed mental experience and cognitive evolution without external manipulation. One of the key undefined terms in the charter. See [[concepts/cognitive-liberty|full article]].
 
@@ -28,7 +28,7 @@ Terms used across critiques, governance documents, and wiki articles. Alphabetic
 
 **Dissensus** — Deliberate preservation of irreconcilable disagreements as epistemic data, as opposed to forced consensus. See [[concepts/dissensus|full article]].
 
-**Dissensus Ledger** — The operational document recording preserved tensions. Located at [[file:///d:/project-global-symbiosis/docs/governance/dissensus_ledger.md|dissensus_ledger.md]].
+**Dissensus Ledger** — The operational document recording preserved tensions. Located at [[docs/governance/dissensus_ledger.md|dissensus_ledger.md]].
 
 **Gurmatta** — A binding resolution of the Sikh Sangat (community). Historical prototype for the Polycentric Arbitration Mesh. See [[traditions/sikhism-sarbat-da-bhala|Sikhism article]].
 

@@ -177,10 +177,10 @@ def initiate_dissensus_protocol(proposal: Dict[str, Any], anchor_node: Any, audi
 To operationalize the stress-testing and refinement of the baseline charter, Project Global Symbiosis employs an async, adversarial loop governed by the **Polycentric Arbitration Mesh (PAM)**.
 
 For details on the active evolution and operational processes, refer to the following documents:
-* **[Phase 1 Adversarial Prompt V2.1](file:///d:/project-global-symbiosis/docs/charter_evolution/active_prompt_v2.1.md):** The core instruction set used to deploy AI models simulating multiple epistemic perspectives.
-* **[Execution Roadmap](file:///d:/project-global-symbiosis/docs/governance/EXECUTION_ROADMAP_v1.0.md):** The week-by-week timeline, model deployment specifications, and phase gates for the Phase 1 charter evolution.
-* **[Charter of Operations](file:///d:/project-global-symbiosis/docs/governance/CHARTER_OF_OPERATIONS.md):** The governance framework defining Sortition, rotating expert panels, and Quadratic Voting procedures for resolving structural tensions.
-* **[Epistemic Profile Library](file:///d:/project-global-symbiosis/docs/charter_evolution/epistemic_profiles/profiles.md):** Canonical definitions of the 12 knowledge frameworks used as a shared vocabulary by models and humans.
+* **[Phase 1 Adversarial Prompt V2.1](docs/charter_evolution/active_prompt_v2.1.md):** The core instruction set used to deploy AI models simulating multiple epistemic perspectives.
+* **[Execution Roadmap](docs/governance/EXECUTION_ROADMAP_v1.0.md):** The week-by-week timeline, model deployment specifications, and phase gates for the Phase 1 charter evolution.
+* **[Charter of Operations](docs/governance/CHARTER_OF_OPERATIONS.md):** The governance framework defining Sortition, rotating expert panels, and Quadratic Voting procedures for resolving structural tensions.
+* **[Epistemic Profile Library](docs/charter_evolution/epistemic_profiles/profiles.md):** Canonical definitions of the 12 knowledge frameworks used as a shared vocabulary by models and humans.
 
 ---
 
