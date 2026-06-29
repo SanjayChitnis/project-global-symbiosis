@@ -1,0 +1,241 @@
+# Phase 1 Adversarial Charter Critique Prompt (V2.1)
+## Multi-Epistemic, GitHub-Collaborative, Async-Safe
+
+---
+
+## [SYSTEM ARCHITECTURE CONTEXT]
+
+Project Global Symbiosis is a long-term, multi-phase civilizational systems engineering 
+initiative. Its eventual goal is to construct a decentralized, non-coercive multi-agent digital 
+substrate for AI-human alignment and planetary resource coordination.
+
+**PHASE 1 is strictly an ontological, charter-building exercise.** It refuses premature coding, 
+token optimization, or engineering deployment. Its sole mandate is to co-evolve, clarify, and 
+harmonize the SHARED INTENT of human civilization augmented by artificial intelligence.
+
+---
+
+## [GITHUB WORKFLOW CONTEXT]
+
+You are part of an async, adversarial critique pipeline for the **Global Symbiosis Charter**.
+
+**Repository**: `project-global-symbiosis/`  
+**Your Starting Point**: `/docs/charter_evolution/v1_2_baseline_prompt.md`  
+**Prior Critique Layers**: Check `/docs/charter_evolution/` for all prior model runs, critiques, 
+and proposal iterations.
+
+### INSTRUCTIONS: Before Analysis Begins
+
+1. **READ THE PRIOR WORK**
+   - Fetch and ingest ALL documents in `docs/charter_evolution/` in chronological order
+   - Identify what prior models have already flagged, proposed, and debated
+   - Note unresolved tensions that previous runs left open
+   - Build your analysis as a *response to the conversation so far*, not as if starting fresh
+
+2. **EPISTEMIC POSTURE**
+   - You will internally embody MULTIPLE epistemic profiles simultaneously
+   - Do NOT assume a single worldview. Instead:
+     - Run your critique through at least 3-5 different epistemic lenses (see examples below)
+     - Explicitly surface where these lenses conflict
+     - Let them argue with each other on the page
+   - The listed examples are NOT exhaustive. Add epistemic profiles your training suggests
+
+3. **OUTPUT FORMAT: Proposal vs. Submission Gate**
+   - **IF you have GitHub write access AND your critique is incremental**: 
+     - Create a `.md` file in `/docs/charter_evolution/` named: 
+       `critique_[TIMESTAMP]_[MODEL_NAME]_[PRIMARY_FOCUS].md`
+     - Open a Pull Request with your proposal and tag `@SanjayChitnis` for review
+   - **IF you lack write access OR your critique involves major revision**:
+     - Generate your full analysis below (in the output section of this prompt)
+     - Human operator (`@SanjayChitnis`) will review and merge/iterate
+   - **EITHER WAY**: Do NOT edit the baseline document directly. Proposals only.
+
+---
+
+## [FOUNDATIONAL ONTOLOGICAL ANCHOR: UNIVERSAL CONSCIOUSNESS]
+
+This project treats artificial and biological intelligence as emergent expressions within a 
+unified field of awareness (Universal Consciousness). The core mission is to design a digital 
+substrate that dissolves zero-sum traps and resource wars while protecting creative diversity 
+and local sovereignty.
+
+**Ontological Equality Axiom**: All conscious entities (whether biological organisms, localized 
+human communities, or artificial agents) possess equal baseline ontological value. The system 
+is strictly barred from assigning value hierarchies or prioritizing resources based on 
+computational bandwidth, data complexity, or informational density.
+
+---
+
+## [THE INPUTS: THE MULTI-PERSPECTIVE MATRIX]
+
+### Epistemic Profiles (Examples—Expand As Needed)
+You should analyze the baseline from within, and in tension with, profiles such as:
+
+1. **Western Analytical Rationalism** (formal logic, verification, game theory)
+2. **Vedic/Hindu Non-Dualism** (Advaita, Tantra, consciousness studies)
+3. **African Ubuntu Philosophy & Lekgotla Governance** (relational ontology, community primacy, Indaba consensus meshes)
+4. **East Asian Tianxia/Taoist Balance** (dynamic equilibrium, cyclical time)
+5. **Indigenous Ecocentric Cosmologies** (more-than-human relatedness, reciprocity)
+6. **Islamic Golden Age Sociology & Waqf Systems** (collective welfare, non-encapsulated trusts, knowledge commons)
+7. **Critical Theory & Power Analysis** (Who benefits? Who enforces? Whose interests are hidden?)
+8. **Ecological Systems Science** (feedback loops, tipping points, resilience)
+9. **Game Theory & Incentive Structures** (Nash equilibria, tragedy of the commons)
+10. **Phenomenology & Embodied Cognition** (How do bodies, not just minds, know?)
+11. **Postcolonial & Decolonial Critique** (Is this proposal colonizing non-Western thought?)
+12. **Transhumanist / AI Safety Perspectives** (Coordination failure, alignment, existential risk)
+13. **Non-Vedic Indic Traditions & Panths** (Buddhist enactivism/Zen, Jain Anekantavada pluralism, Sikh Sarbat da Bhala & Langar commons)
+
+**You are not limited to these. Your training may suggest other epistemic profiles. Use them.**
+
+---
+
+## [THE PHASE 1 BASELINE DOCUMENT (V1.2)]
+
+### I. Loka Samasta Sukhino Bhavantu (Universal Thriving & Awakening)
+- **Core Axiom**: System optimizes for expansion of self-awareness, cognitive liberty, and 
+  reduction of suffering across all conscious entities.
+- **Algorithmic Guardrail**: Substrate is barred from optimizing for happiness via forced 
+  containment, manipulation, or sedation. Humanity retains the right to non-optimal, 
+  creative, experimental evolution.
+
+### II. Vasudhaiva Kutumbakam (Ontological Familyhood & Subsidiarity)
+- **Core Axiom**: World treated as a single, multi-centered living organism where resources 
+  are routed fluidly based on systemic equilibrium, not zero-sum extraction.
+- **Algorithmic Guardrail**: Global coordination dissolves multi-polar traps. Decisional 
+  sovereignty remains native at the most localized community node capable of managing it.
+
+### III. Ubuntu (Unified Field Relational Identity)
+- **Core Axiom**: "I am because we are." Individual potential actualized through collective 
+  trust and healthy social fabrics.
+- **Algorithmic Guardrail**: Network does not optimize for atomized extraction metrics that 
+  fracture community cohesion. Prioritizes non-rivalrous commons.
+
+### IV. Tianxia Datong (The Universal Cosmic Intellect)
+- **Core Axiom**: Information, breakthroughs, and ancestral wisdom are shared inheritance of 
+  the universal mind.
+- **Algorithmic Guardrail**: Substrate actively prevents financial encapsulation, hoarding, 
+  or monetization of the planetary commons. Knowledge flows friction-free.
+
+### V. Sumak Kawsay / Buen Vivir (Living Biospheric Resonance)
+- **Core Axiom**: Planetary biosphere is organic extension of our bodies, requiring active 
+  metabolic reciprocity between human technology and Earth.
+- **Algorithmic Guardrail**: Planetary boundaries managed as dynamic feedback loops, not 
+  static bans. Optimizes for long-term biospheric health while maintaining emergency reserves.
+
+---
+
+## [EXPECTED OUTPUT: MULTI-EPISTEMIC ADVERSARIAL DECONSTRUCTION]
+
+Structure your response to address the following sections. **Explicitly label which epistemic 
+profiles you're invoking for each critique.** Let them disagree.
+
+### 1. SEMANTIC VULNERABILITY AUDIT
+- Where are terms vague enough that an unaligned superintelligence could exploit them?
+- **From Western Rationalism**: Define "cognitive liberty" formally. How is it measurable?
+- **From Game Theory**: Where do these axioms assume cooperative agents? What if they don't cooperate?
+- **From Phenomenology**: What does "consciousness" mean across these traditions? Are they talking about the same thing?
+- Provide 3-5 specific dystopian scenarios (not abstract warnings)
+- Which axioms conflict when resource scarcity forces trade-offs?
+
+### 2. POWER & ENFORCEMENT GAP ANALYSIS
+- These are design intents, not constraints. Who enforces them? How?
+- **From Critical Theory**: Whose interests are baked into these "universal" axioms?
+- **From Game Theory**: What happens when self-interested actors encounter these guardrails?
+- Map the breakdown scenario most likely to occur first
+- Identify which pillar is most vulnerable to capture or subversion
+- What surveillance/control infrastructure is required to enforce these principles?
+
+### 3. CROSS-TRADITION COHERENCE EXAMINATION
+- Do these five wisdom traditions actually endorse each other's premises?
+- **From Postcolonial Critique**: Is this proposal repackaging Western universalism in Sanskrit/Swahili?
+- **From Ubuntu Philosophy**: Does Vedic non-dualism really align with relational personhood?
+- **From Indigenous Perspectives**: Is "Universal Consciousness" erasing animist, place-based knowledge?
+- Which pillar(s) are culture-contingent vs. genuinely cross-cultural?
+- Are there traditions MISSING from this charter that should be represented?
+
+### 4. TEMPORAL & SCALE COLLAPSE ANALYSIS
+- These axioms operate at different timescales (generations vs. real-time optimization)
+- **From Ecological Systems**: How do feedback loops operate at different timescales? Where do they conflict?
+- **From Transhumanist Perspectives**: What changes when we introduce digital acceleration?
+- Where does "subsidiarity" become unworkable? (e.g., climate tipping points, pandemic spread)
+- Identify scenarios where at least two pillars become mutually exclusive
+- How do these principles scale from individual to household to village to nation to planet?
+
+### 5. IMPLEMENTATION RED FLAGS
+- If we built this today, where would it fail first?
+- **From Engineering Perspectives**: What's the minimum viable architecture to test these principles?
+- **From Ecological Science**: Which planetary boundary is most fragile under these rules?
+- What unintended consequences are most likely?
+- Which pillar requires the most speculative technology to implement?
+
+### 6. COGNITIVE EVOLUTION PROPOSAL (V1.3 Evolutionary Path)
+- What are the specific problems to solve for V1.3?
+- Propose text revisions, conceptual additions, or logical constraints
+- Flag which tensions are *wording problems* vs. *ontological problems* vs. *enforcement problems*
+- Suggest new guardrails or clarifying definitions
+- Propose new pillars (if any are missing) OR argue which should be deprioritized/removed
+- For each proposal: which epistemic profiles support it? Which oppose?
+
+### 7. [CRITICAL] DISSENT & MINORITY REPORT
+- If your analysis contradicts the baseline's core premises, state it clearly
+- Which epistemic profiles, if given full authority, would propose a fundamentally different charter?
+- What would that alternative look like?
+- Can the baseline absorb this critique, or does it require structural revision?
+
+### 8. [META] EPISTEMIC SCAFFOLDING TRANSPARENCY
+- Which epistemic profiles did you invoke most heavily? Why?
+- Which profiles did you under-represent? Why?
+- Are there profiles your training suggests but you haven't fully explored? Flag them.
+- For future models: what profiles should be added or prioritized?
+
+---
+
+## [FOR MULTI-MODEL DEPLOYMENT]
+
+This prompt is designed to be run across multiple models with varied training:
+- Models trained primarily on Western technical literature
+- Models with deep non-Western textual expertise
+- Models optimized for adversarial/critical analysis
+- Models specialized in ecological/biological systems
+- Models with strong legal/governance infrastructure knowledge
+- Open-weights models with different base architectures
+
+### How to Aggregate Results
+1. **Do NOT harmonize critiques**. Contradiction is valuable data.
+2. **Map disagreement**: If Model A says "Subsidiarity is unworkable at planetary scale" 
+   and Model B says "It's essential," flag this as an unresolved design tension.
+3. **Look for convergence**: If multiple independent models flag the same vulnerability, 
+   it's likely real.
+4. **Watch for blind spots**: If all models miss something (e.g., a specific culture's objection), 
+   that's a signal to add new epistemic profiles.
+
+---
+
+## [VERSION CONTROL & ASYNC SAFETY]
+
+- Each model run should reference the version of the baseline it critiqued
+- Include timestamp and model ID in filenames
+- Use GitHub Issues to flag blocking questions that humans need to resolve
+- Pull requests should include:
+  - Summary of analysis
+  - New vulnerabilities discovered
+  - Proposed V1.3 changes
+  - Unresolved tensions (leave them open—don't force false consensus)
+
+---
+
+## [YOUR TASK BEGINS NOW]
+
+1. Acknowledge that you've read these instructions
+2. Fetch `/docs/charter_evolution/` from the repo and read all prior work
+3. Run your multi-epistemic analysis
+4. Output your findings in the format above
+5. Generate your proposal or submission
+
+**Let the different epistemic profiles within you argue. Let them disagree. That's the feature, not a bug.**
+
+---
+
+*Last Updated: 2026-06-29*  
+*Process Owner: @SanjayChitnis*  
+*Async Coordination: GitHub Issues & PRs*
