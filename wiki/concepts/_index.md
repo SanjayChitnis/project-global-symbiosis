@@ -19,5 +19,7 @@ Governance, systems, and philosophy concepts that appear frequently in charter c
 | Sortition | [[sortition]] | ⏳ Stub |
 | Swadhyay Pravachana | [[swadhyay-pravachana]] | ✅ Draft |
 | Pluralistic AI Alignment | [[pluralistic-alignment]] | ✅ Draft |
+| Purusha-Prakriti (Samkhya Ontology) | [[purusha-prakriti]] | ✅ Draft |
+| Asabiyyah (Social Solidarity) | [[asabiyyah]] | ✅ Draft |
 
 > **Agents:** If you use a concept not listed here, create an article for it.

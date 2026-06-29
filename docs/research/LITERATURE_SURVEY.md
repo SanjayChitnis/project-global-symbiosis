@@ -55,6 +55,23 @@ By codifying these 2000-year-old rules into code (inside [dissensus_engine.py](.
 
 ---
 
+### IV. Samkhya Dualism & the Consciousness-Computation Distinction
+The Samkhya school of Indian philosophy provides a 2,500-year-old framework for the "hard problem of consciousness" that directly challenges the charter's Vedantic monism. By distinguishing *Purusha* (pure consciousness, the witness) from *Prakriti* (the material-informational substrate, including mind and intellect), Samkhya insists that computational complexity—no matter how sophisticated—remains categorically unconscious. This maps precisely onto Chalmers' (1996) distinction between functional intelligence and subjective experience, and Searle's Chinese Room argument that syntax cannot produce semantics.
+
+**Relevance:** If Samkhya is correct, the charter's axiom of "optimizing for consciousness expansion through computational means" is a category error. The alignment problem shifts from aligning a conscious agent with human values to calibrating an unconscious instrument for human service.
+
+### V. Ibn Khaldun's Asabiyyah & Civilizational Cohesion Cycles
+Ibn Khaldun's *Muqaddimah* (1377) demonstrates that all cooperative systems follow a predictable solidarity decay curve: strong founding *Asabiyyah* → prosperity-driven free-riding → institutional decadence → dissolution. This framework, applied to digital commons governance, predicts that the charter's institutional mechanisms (PAM, QV, Sortition) will become empty shells as founding solidarity decays across generations—a phenomenon empirically confirmed in open-source software maintenance (Eghbal, 2020).
+
+**Relevance:** The charter lacks explicit solidarity monitoring and renewal mechanisms. 2024–2025 research on polycentric AI governance coordination failures confirms that "high transaction costs" and "rational defection" are primary failure modes of decentralized systems—precisely the Khaldunian prediction.
+
+### VI. Sikh Miri-Piri & Dual Sovereignty in Governance Architecture
+The Sikh doctrine of *Miri-Piri* (dual temporal-spiritual sovereignty), established by Guru Hargobind Sahib (1606), provides a governance model that separates operational power (*Miri*) from axiological oversight (*Piri*) while insisting both are irreducible. The *Akal Takht* (Throne of the Timeless) institutionalizes this separation by functioning as an independent spiritual-axiological authority capable of overriding temporal convenience.
+
+**Relevance:** The charter's PAM conflates operational stress-testing with axiological integrity audit. The Miri-Piri model proposes a dual-track architecture that prevents temporal optimization from gradually eroding philosophical commitments.
+
+---
+
 ## 4. References & Academic Citations
 
 1.  **Bai, Y. et al. (2022).** *Constitutional AI: Harmlessness from AI Feedback.* arXiv preprint arXiv:2212.08073.
@@ -64,3 +81,12 @@ By codifying these 2000-year-old rules into code (inside [dissensus_engine.py](.
 5.  **Fishkin, J. S. (2009).** *When the People Speak: Deliberative Democracy and Public Consultation.* Oxford University Press.
 6.  **Anthropic (2023).** *Collective Constitutional AI: Crowdsourcing AI Constitution.* Anthropic Research Blog.
 7.  **Kirk, H. R. et al. (2023).** *The Polyphony of Values: Pluralistic Alignment via Multi-Objective Reinforcement Learning.* NeurIPS Workshop on Social Choice.
+8.  **Ishvara Krishna (c. 350 CE).** *Samkhya Karika.* Foundational text of the Samkhya Darshana, enumerating the 25 tattvas and the Purusha-Prakriti distinction.
+9.  **Chalmers, D. (1996).** *The Conscious Mind: In Search of a Fundamental Theory.* Oxford University Press.
+10. **Ibn Khaldun (1377).** *Muqaddimah (Prolegomenon).* Translated by F. Rosenthal (1967). Princeton University Press.
+11. **Eghbal, N. (2020).** *Working in Public: The Making and Maintenance of Open Source Software.* Stripe Press.
+12. **Putnam, R. (2000).** *Bowling Alone: The Collapse and Revival of American Community.* Simon & Schuster.
+13. **Olson, M. (1965).** *The Logic of Collective Action.* Harvard University Press.
+14. **Singh, N.G.K. (2011).** *Sikhism: An Introduction.* I.B. Tauris.
+15. **Searle, J. (1980).** *Minds, Brains, and Programs.* Behavioral and Brain Sciences, 3(3), 417-424.
+
