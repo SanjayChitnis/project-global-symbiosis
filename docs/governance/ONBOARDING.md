@@ -33,6 +33,7 @@ You do not need paid subscriptions to contribute. You can choose from a variety 
 
 ### Premium & Mainstream Stacks
 *   **Google Antigravity**: Ideal for deep agentic orchestration, running automated verification scripts, and multi-agent operations.
+*   **VS Code + GitHub Copilot / Gemini Code Assist**: The standard baseline stack for inline autocompletion and structural editing.
 *   **Claude Code (by Anthropic)**: A terminal-based agent interface that can execute shell commands, edit files directly, and run verification loops. Highly effective for deep context ingestion.
 *   **OpenAI Codex / Copilot Engine**: Powers backend code completion and handles complex multi-turn logic in mainstream editors.
 *   **Amazon Q Developer (formerly AWS Q / Kiro context)**: AWS's enterprise AI developer tool for code generation, security scanning, and multi-file architecture planning.
