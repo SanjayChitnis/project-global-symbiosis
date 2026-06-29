@@ -37,44 +37,55 @@ Before writing new critiques, synthesis logs, or draft proposals, the agent must
 
 ---
 
-## 🔁 THE SIX-STEP EVOLUTION CYCLE
+## 🔁 THE SIX-STEP EVOLUTION SPRINT CYCLE
+
+Each execution loop is conducted as a **Sprint** focusing on a concrete milestone or tension-resolution, bookended by planning and retrospective gates.
 
 ```
-      ┌─────────────────────────────────────────────────────────┐
-      │  Step 1: Critique Wave                                  │
-      │  Deploy AI Swarm using docs/charter_evolution/active_*  │
-      └──────────────────────────┬──────────────────────────────┘
-                                 │
-                                 ▼
-      ┌─────────────────────────────────────────────────────────┐
-      │  Step 2: Aggregate & Synthesize                         │
-      │  Generate SYNTHESIS_WAVE_N.md                           │
-      └──────────────────────────┬──────────────────────────────┘
-                                 │
-                                 ▼  🚧 [GATE 1: @SanjayChitnis Review]
-      ┌─────────────────────────────────────────────────────────┐
-      │  Step 3: Polycentric Arbitration                        │
-      │  Assemble Panel / run QV (Interim: @SanjayChitnis only)  │
-      └──────────────────────────┬──────────────────────────────┘
-                                 │
-                                 ▼  🚧 [GATE 2: @SanjayChitnis Review]
-      ┌─────────────────────────────────────────────────────────┐
-      │  Step 4: Draft Proposal & Diffs                         │
-      │  Generate proposals/proposal_vX.Y_draft.md              │
-      └──────────────────────────┬──────────────────────────────┘
-                                 │
-                                 ▼  🚧 [GATE 3: @SanjayChitnis Review]
-      ┌─────────────────────────────────────────────────────────┐
-      │  Step 5: Validation Wave                                │
-      │  Re-deploy swarm to check new draft limits              │
-      └──────────────────────────┬──────────────────────────────┘
-                                 │
-                                 ▼  🚧 [GATE 4: @SanjayChitnis Review]
-      ┌─────────────────────────────────────────────────────────┐
-      │  Step 6: Lock & Tag Canonical                           │
-      │  Tag git release; promote draft prompt to active        │
-      └─────────────────────────────────────────────────────────┘
-                                    🚧 [GATE 5: @SanjayChitnis Final Signoff]
+       ┌─────────────────────────────────────────────────────────┐
+       │  Sprint Planning Gate (Goal: Define Focus & Roles)     │
+       └──────────────────────────┬──────────────────────────────┘
+                                  │
+                                  ▼
+       ┌─────────────────────────────────────────────────────────┐
+       │  Step 1: Critique Wave                                  │
+       │  Deploy AI Swarm using docs/charter_evolution/active_*  │
+       └──────────────────────────┬──────────────────────────────┘
+                                  │
+                                  ▼
+       ┌─────────────────────────────────────────────────────────┐
+       │  Step 2: Aggregate & Synthesize                         │
+       │  Generate SYNTHESIS_WAVE_N.md                           │
+       └──────────────────────────┬──────────────────────────────┘
+                                  │
+                                  ▼  🚧 [GATE 1: Steward Review]
+       ┌─────────────────────────────────────────────────────────┐
+       │  Step 3: Polycentric Arbitration                        │
+       │  Assemble Panel / run QV (Interim: Steward only)        │
+       └──────────────────────────┬──────────────────────────────┘
+                                  │
+                                  ▼  🚧 [GATE 2: Steward Review]
+       ┌─────────────────────────────────────────────────────────┐
+       │  Step 4: Draft Proposal & Diffs                         │
+       │  Generate proposals/proposal_vX.Y_draft.md              │
+       └──────────────────────────┬──────────────────────────────┘
+                                  │
+                                  ▼  🚧 [GATE 3: Steward Review]
+       ┌─────────────────────────────────────────────────────────┐
+       │  Step 5: Validation Wave                                │
+       │  Re-deploy swarm to check new draft limits              │
+       └──────────────────────────┬──────────────────────────────┘
+                                  │
+                                  ▼  🚧 [GATE 4: Steward Review]
+       ┌─────────────────────────────────────────────────────────┐
+       │  Step 6: Lock & Tag Canonical                           │
+       │  Tag git release; promote draft prompt to active        │
+       └──────────────────────────┬──────────────────────────────┘
+                                  │
+                                  ▼  🚧 [GATE 5: Steward Final Signoff]
+       ┌─────────────────────────────────────────────────────────┐
+       │  Sprint Retrospective Gate (Goal: Refine Infrastructure) │
+       └─────────────────────────────────────────────────────────┘
 ```
 
 ---
@@ -83,8 +94,9 @@ Before writing new critiques, synthesis logs, or draft proposals, the agent must
 
 This loop operationalizes the phases defined in [EXECUTION_ROADMAP_v1.0.md](file:///d:/project-global-symbiosis/docs/governance/EXECUTION_ROADMAP_v1.0.md). Each step maps to a roadmap phase:
 
-| Loop Step | ROADMAP Phase | Key Deliverable |
-|-----------|---------------|-----------------|
+| Loop Step | ROADMAP Phase / Milestone | Key Deliverable |
+|-----------|---------------------------|-----------------|
+| **Sprint Planning** | Sprint Kickoff | Target Backlog & Model Roster |
 | Step 1: Critique Wave | Phase 2 (§2.1, §2.2) | critique files + `MANIFEST.json` per run |
 | Step 2: Synthesis | Phase 2 (§2.3) | `SYNTHESIS_WAVE_N.md` + Epistemic Balance Sheet |
 | Step 2.5: Emergent Profile Check | Phase 2 (new) | Profile clustering audit — are unlisted profiles forming? |
@@ -92,12 +104,13 @@ This loop operationalizes the phases defined in [EXECUTION_ROADMAP_v1.0.md](file
 | Step 4: Draft Proposal & Diffs | Phase 3 (§3.3) | `proposal_vX.Y_consolidated_draft.md` |
 | Step 5: Validation Wave | Phase 4 (§4.1) | validation critique files + red-team injection |
 | Step 6: Lock & Tag | Phase 4 (§4.2) | git tag + archived prompt |
+| **Sprint Retrospective** | Sprint Closeout | Process improvements logged to `failure-registry.md` |
 
 ---
 
 ## 🤖 MODEL ROSTER (Wave Assignments)
 
-Each critique wave requires at least **four model roles**. Assign models before starting each wave and log them in the wave's `MANIFEST.json`:
+Each critique wave requires at least **four model roles**. Assign models before starting each wave during Sprint Planning and log them in the wave's `MANIFEST.json`:
 
 | Role | Primary Model | Focus |
 |------|--------------|-------|
@@ -114,11 +127,19 @@ Each critique wave requires at least **four model roles**. Assign models before 
 
 ## 🛠️ MILESTONE CHECKPOINTS & ARBITRATION RULES
 
+### Sprint Planning Gate
+*   **Action**:
+    1.  The Project Steward defines the Sprint Goal (e.g. "Resolve TENS-1 Subsidiarity Scale-Collapse").
+    2.  The Project Steward assigns models to active roles for the critique wave.
+    3.  Human Domain Experts review the sprint backlog and offer initial guidance focus areas.
+*   **Output**: Updated `project-state.md` containing the active Sprint Goal and assigned tasks.
+
 ### Step 1: Critique Wave
 * **Context Ingestion Requirement:** The executing agent must read all prior critique files in `docs/charter_evolution/critiques/` to identify previously flagged vulnerabilities and ensure the new critique builds on top of the existing debate rather than repeating it.
 * **Action:** Launch AI agents (via different IDEs or the orchestrator script) using the current [active_prompt_vX.Y.md](file:///d:/project-global-symbiosis/docs/charter_evolution/active_prompt_v2.1.md).
 * **Naming Output:** `docs/charter_evolution/critiques/critique_[YYYYMMDD]_[MODEL]_[FOCUS]_v[PROMPT_VERSION].md`.
 * **Execution Command:** `python scripts/agentic_orchestrator.py pilot --model [MODEL_NAME] --focus [FOCUS]`
+* **Human Task**: Human Initiator launches model sessions; Domain Experts check metadata formatting.
 
 ### Step 2: Synthesis
 * **Context Ingestion Requirement:** The synthesis engine must analyze all current wave critiques and cross-reference them with the previous wave's synthesis (e.g. `SYNTHESIS_WAVE_N-1.md`) to verify if past issues are persisting or evolving.
@@ -139,6 +160,7 @@ Each critique wave requires at least **four model roles**. Assign models before 
 * **Interim Rule:** Because external experts are not yet active, the Human Initiator acts as the sole voice. Panel sortition and Quadratic Voting models are run in simulation, but final vetoes and credit weights are dictated by the Human Initiator.
 * **Dissensus Ledger:** Irreconcilable or healthy tensions (e.g., local coal use vs. global biospheric tipping point) are documented in [dissensus_ledger.md](file:///d:/project-global-symbiosis/docs/governance/dissensus_ledger.md) instead of being deleted.
 * **🚧 GATE 2 (Steward Review):** The Project Steward signs off on the arbitration results and consensus compromises.
+* **Human Task**: Domain Experts cast Quadratic votes (via depositions/interviews).
 
 ### Step 4: Draft Proposal & Diffs
 * **Context Ingestion Requirement:** Ingest the previous `proposal_v[PREVIOUS]_consolidated_draft.md` and the approved compromises from Step 3. Ensure that the new draft integrates these changes smoothly without breaking unchanged axioms.
@@ -158,6 +180,13 @@ Each critique wave requires at least **four model roles**. Assign models before 
   2. Promote the draft prompt to `docs/charter_evolution/active_prompt_v[NEW].md`.
   3. Commit and tag release `v[CHARTER_VERSION]-canonical`.
 * **🚧 GATE 5 (Final Signoff):** The Project Steward provides the final signoff, and locks the Git tag.
+
+### Sprint Retrospective Gate
+*   **Action**:
+    1.  The Project Steward gathers process feedback from the Human Initiator and Domain Experts.
+    2.  The Swadhyay Pravachana Contributor audits the wiki for missing linkages or stubs.
+    3.  Identify any process failures and log them directly in `memory/failure-registry.md` to update the anti-memory system.
+*   **Output**: Process improvements committed to `failure-registry.md` and `project-state.md` retrospectively updated.
 
 ---
 

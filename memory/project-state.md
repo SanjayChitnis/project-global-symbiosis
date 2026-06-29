@@ -8,18 +8,43 @@
 
 ## ⚡ Current Status at a Glance
 
-| Dimension | Status |
-|-----------|--------|
-| **Phase** | Phase 1 — Ontological Charter Evolution |
-| **Active Charter Version** | v1.2 (being stress-tested) |
-| **Target Next Version** | v1.3 |
-| **Current Wave** | Wave 1 — 🟡 In Progress (1 of 4–5 critiques done) |
-| **Last Gate Passed** | Infrastructure setup complete (LOOP.md, orchestrator, wiki, memory) |
-| **Next Milestone** | Wave 1 critiques complete → SYNTHESIS_WAVE_1 → Project Steward Gate 1 review |
-| **Blocking Tensions Open** | 2 (TENS-1, TENS-2) |
-| **Execution Mode** | Mode 1 — IDE-based (no APIs needed) |
-| **Human Arbiters Active** | 1 (Human Initiator — sole interim arbiter) |
-| **External Experts Onboarded** | 0 (Phase 1 target: 8 domain experts) |
+| Dimension | Status | Notes |
+|-----------|--------|-------|
+| **Phase** | Phase 1 — Ontological Charter Evolution | Weeks 1-11 |
+| **Current Release Goal**| Release v1.3 (Consolidated Charter) | Target Lock: Week 8 |
+| **Current Sprint** | Sprint 1 (Wave 1 Exploration) | Date: 2026-06-29 to 2026-07-13 |
+| **Sprint Goal** | Bootstrap infrastructure & run Wave 1 critiques | Target outcome: SYNTHESIS_WAVE_1 |
+| **Active Charter Version** | v1.2 (being stress-tested) | - |
+| **Target Next Version** | v1.3 | - |
+| **Current Wave** | Wave 1 — 🟡 In Progress (1 of 4–5 critiques done) | - |
+| **Last Gate Passed** | Infrastructure setup complete (LOOP.md, orchestrator, wiki, memory) | - |
+| **Next Milestone** | Wave 1 critiques complete → SYNTHESIS_WAVE_1 → Project Steward Gate 1 review | - |
+| **Blocking Tensions Open** | 2 (TENS-1, TENS-2) | - |
+| **Execution Mode** | Mode 1 — IDE-based (no APIs needed) | - |
+| **Human Arbiters Active** | 1 (Human Initiator — sole interim arbiter) | - |
+| **External Experts Onboarded** | 0 (Phase 1 target: 8 domain experts) | - |
+
+---
+
+## 🏃 Active Sprint Backlog & Task Allocation
+
+| Task ID | Description | Role / Owner | Status |
+|---------|-------------|--------------|--------|
+| T-S1-01 | Configure IDE workspaces for Mode 1 critique waves | Human Initiator | ✅ Completed |
+| T-S1-02 | Run Power & Enforcement Adversary critique (Llama/Mistral) | Critique Generalist | ⏳ Pending |
+| T-S1-03 | Run Cultural Coherence Examiner critique (Gemini Flash) | Cultural Examiner | ⏳ Pending |
+| T-S1-04 | Audit draft critiques for metadata schema validation | Human Initiator | ⏳ Pending |
+| T-S1-05 | Compile SYNTHESIS_WAVE_1 & compute Epistemic Balance Sheet | Synthesis Aggregator | ⏳ Pending |
+| T-S1-06 | Review and sign off on synthesis draft (Gate 1 review) | Project Steward | ⏳ Pending |
+
+---
+
+## 🔄 Last Sprint Retrospective Action Items
+
+| Retro ID | Action Item | Target File / Area | Status |
+|----------|-------------|--------------------|--------|
+| R-S0-01 | Strip personal names from codebase & setup role abstractions | `ROLES.md`, `LOOP.md` | ✅ Completed |
+| R-S0-02 | Add Sprint Planning and Retrospective checkpoints to Loop | `LOOP.md`, `ROLES.md` | ✅ Completed |
 
 ---
 

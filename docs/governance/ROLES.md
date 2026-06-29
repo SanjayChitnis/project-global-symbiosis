@@ -11,6 +11,9 @@ This document defines the roles and responsibilities required to orchestrate the
 *   **Definition**: The ultimate gatekeeper, coordinator, and structural curator of the project.
 *   **Assigned to**: **@SanjayChitnis** (for the duration of Phase 1 bootstrapping).
 *   **Responsibilities**:
+    *   **Release Planning**: Define scope, targets, and lock-in criteria for new version releases.
+    *   **Sprint Planning**: Facilitate the definition of Sprint Goals and model assignments.
+    *   **Sprint Retrospectives**: Lead the analysis of retros, updating the failure registry and procedural docs.
     *   Review and sign off on all synthesis documents (`SYNTHESIS_WAVE_N.md`).
     *   Act as the tie-breaker and final arbiter in Polycentric Arbitration simulations.
     *   Maintain structural repository standards (IDE neutrality, directory hygiene).
@@ -20,6 +23,7 @@ This document defines the roles and responsibilities required to orchestrate the
 ### 2. Domain Expert / Deliberation Circle Member
 *   **Definition**: Scholars, systems scientists, and traditional elders representing specific worldview axes.
 *   **Responsibilities**:
+    *   **Sprint/Release Alignment**: Participate asynchronously in release planning and retros.
     *   Provide asymmetric, async depositions responding to targeted friction questions.
     *   Participate in Sortition-assembled Polycentric Arbitration Panels.
     *   Cast Quadratic Votes on consolidated draft proposals to shape final version changes.
@@ -28,6 +32,7 @@ This document defines the roles and responsibilities required to orchestrate the
 ### 3. Community Commenter
 *   **Definition**: Broad public participants who review the repository asynchronously.
 *   **Responsibilities**:
+    *   **Retrospective Feedback**: Identify process issues or coordination friction.
     *   Identify blind spots or unrepresented traditions by opening GitHub Issues.
     *   Comment on open PRs or propose alternative wording on draft proposals.
 

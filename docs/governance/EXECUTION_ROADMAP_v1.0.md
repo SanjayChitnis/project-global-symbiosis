@@ -302,18 +302,33 @@ git branch proposal/v1_3_draft_C
 
 Polycentric Arbitration Mesh compares, comments, then merges best one.
 
----
+## TIMELINE, RELEASES & SPRINTS
 
-## TIMELINE & MILESTONES
+The project is structured into three progressive releases, each composed of explicit sprints. Every release boundary requires a **Release Planning Session** led by the Project Steward to determine lock-in criteria, evaluate the epistemic balance sheet, and define new baseline parameters.
 
-| Week | Milestone | Owner | Gate |
-|------|-----------|-------|------|
-| 1-2 | Repo setup + epistemic profile library finalized | Sanjay | None |
-| 3-4 | First critique wave completes (4-5 models) | Models + Humans | Consensus on Wave 1 synthesis |
-| 5-6 | Asymmetric Async Deliberation; Polycentric Arbitration Mesh convenes; V1.3 draft authored | Domain experts | Deliberation log signed off |
-| 7-8 | Second critique wave; V1.3 iterated or locked | Models | <5 blocking issues remaining |
-| 9-10 | Community comment period (open repo to broader comment) | Public | Core tensions resolved |
-| 11 | **V1.3 LOCKED** as canonical charter for Phase 2 planning | Sanjay | Tag git release |
+```
+                  [ Release v1.3: Foundation ]
+                    ├── Sprint 1: Wave 1 Exploration
+                    └── Sprint 2: Wave 1 Arbitration & Draft
+                                 │
+                                 ▼ (Release Planning Gate)
+                  [ Release v1.4: Plurality ]
+                    ├── Sprint 3: Expert Deposition Wave
+                    └── Sprint 4: Wave 2 Validation
+                                 │
+                                 ▼ (Release Planning Gate)
+                  [ Release v2.0: Canonical Lock ]
+                    ├── Sprint 5: Public Comment Assembly
+                    └── Sprint 6: Red-Team Injection & Lock
+```
+
+### Release Breakdown
+
+| Release | Focus / Milestone | Target Gate |
+|---------|-------------------|-------------|
+| **Release v1.3** | Establish baseline consensus & document open tensions (TENS-1, TENS-2) | Consensus on Synthesis Wave 1; Draft Consolidated Charter v1.3 created. |
+| **Release v1.4** | Integrate async depositions from external domain experts to resolve tensions | Deliberation logs signed off; Validation swarm passes check. |
+| **Release v2.0** | Open public comment assemblies, run final red-team injection, and lock tag | Git release tag v2.0-canonical locked by Project Steward. |
 
 ---
 
