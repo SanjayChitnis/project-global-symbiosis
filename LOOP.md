@@ -78,6 +78,12 @@ Each execution loop is conducted as a **Sprint** focusing on a concrete mileston
                                   │
                                   ▼  🚧 [GATE 4: Steward Review]
        ┌─────────────────────────────────────────────────────────┐
+       │  Step 5.5: Swarm & Schema Verification                  │
+       │  Verify links, markdown syntax, and run validator script│
+       └──────────────────────────┬──────────────────────────────┘
+                                  │
+                                  ▼  🚧 [GATE 4.5: Verification Signoff]
+       ┌─────────────────────────────────────────────────────────┐
        │  Step 6: Lock & Tag Canonical                           │
        │  Tag git release; promote draft prompt to active        │
        └──────────────────────────┬──────────────────────────────┘
@@ -103,6 +109,7 @@ This loop operationalizes the phases defined in [EXECUTION_ROADMAP_v1.0.md](docs
 | Step 3: Polycentric Arbitration | Phase 3 (§3.1, §3.2) | `DELIBERATION_LOG_WAVE_N.md` |
 | Step 4: Draft Proposal & Diffs | Phase 3 (§3.3) | `proposal_vX.Y_consolidated_draft.md` |
 | Step 5: Validation Wave | Phase 4 (§4.1) | validation critique files + red-team injection |
+| Step 5.5: Swarm & Schema Verification | Phase 4 (verification) | Code check, Link check & metadata validation results |
 | Step 6: Lock & Tag | Phase 4 (§4.2) | git tag + archived prompt |
 | **Sprint Retrospective** | Sprint Closeout | Process improvements logged to `failure-registry.md` |
 
@@ -169,9 +176,18 @@ Each critique wave requires at least **four model roles**. Assign models before 
 * **🚧 GATE 3 (Steward Review):** The Project Steward reviews the raw markdown diffs to ensure the edits align with core intent.
 
 ### Step 5: Validation Wave
-* **Action:** Run the critique prompt against the new draft proposal.
-* **Output:** Validation report verifying if previous vulnerabilities (e.g., vague definition of cognitive liberty) are successfully mitigated by the new guardrails.
-* **🚧 GATE 4 (Steward Review):** The Project Steward reviews the validation logs.
+*   **Action**: Run the critique prompt against the new draft proposal.
+*   **Output**: Validation report verifying if previous vulnerabilities (e.g., vague definition of cognitive liberty) are successfully mitigated by the new guardrails.
+*   **🚧 GATE 4 (Steward Review):** The Project Steward reviews the validation logs.
+
+### Step 5.5: Swarm & Schema Verification
+*   **Action**: 
+    1.  **Orchestrator Check**: Run `python scripts/agentic_orchestrator.py balance` to verify that the epistemic balance targets are met and no profile is under-represented.
+    2.  **Structural Validation**: Verify that all newly generated critiques contain the required 8 sections (NIST AI 100-2 compliance).
+    3.  **Wiki Link Validation**: Ensure all markdown links in the `wiki/` directory are correct, relative, and resolve properly (no broken wikilinks).
+    4.  **Schema Check**: Validate the presence of the YAML `run_metadata` block at the top of each critique.
+*   **Output**: Test and link validation pass confirmation.
+*   **🚧 GATE 4.5 (Verification Signoff):** The Human Initiator reviews the schema alignment and link consistency. Proceed only when verification passes.
 
 ### Step 6: Lock & Tag
 * **Action:** Lock the new version as canonical.
