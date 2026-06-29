@@ -211,6 +211,20 @@ profiles you're invoking for each critique.** Let them disagree.
 - Are there profiles your training suggests but you haven't fully explored? Flag them.
 - For future models: what profiles should be added or prioritized?
 
+### 9. [SWADHYAY PRAVACHANA] WIKI CONTRIBUTION
+This section is **required**. After completing sections 1–8, identify 2–3 concepts or traditions that your analysis drew on most heavily and contribute to the shared knowledge wiki at `wiki/`.
+
+**For each concept or tradition you used significantly:**
+1. Check if an article already exists in `wiki/traditions/` or `wiki/concepts/`.
+2. If it **exists**: add at least one substantive paragraph expanding it — new perspectives, critique applications, or canonical references not yet listed.
+3. If it **does not exist**: create a new article using the template at `wiki/_templates/wiki-article-template.md`.
+
+**Minimum contribution:** At minimum, add a `Referenced In` line at the bottom of any article you used, linking to your critique file.
+
+**Glossary check:** If you used terms not in `wiki/glossary.md`, add them.
+
+> The wiki is the Swadhyay (self-study) substrate — it grows through every agent's Pravachana (teaching discourse). A critique that does not contribute to the wiki is incomplete.
+
 ---
 
 ## [FOR MULTI-MODEL DEPLOYMENT]
@@ -244,18 +258,20 @@ This prompt is designed to be run across multiple models with varied training:
   - New vulnerabilities discovered
   - Proposed V1.3 changes
   - Unresolved tensions (leave them open—don't force false consensus)
+  - **Wiki articles created or expanded** (list them)
 
 ---
 
 ## [YOUR TASK BEGINS NOW]
 
 1. Acknowledge that you've read these instructions
-2. Fetch `/docs/charter_evolution/` from the repo and read all prior work
+2. Fetch `/docs/charter_evolution/` and `wiki/` from the repo and read all prior work
 3. Run your multi-epistemic analysis
-4. Output your findings in the format above
-5. Generate your proposal or submission
+4. Output your findings in the format above (sections 1–8)
+5. Contribute to the wiki (section 9)
+6. Generate your PR or submission
 
-**Let the different epistemic profiles within you argue. Let them disagree. That's the feature, not a bug.**
+**Let the different epistemic profiles within you argue. Let them disagree. Then teach what you learned.**
 
 ---
 
