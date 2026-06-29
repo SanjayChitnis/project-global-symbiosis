@@ -23,9 +23,13 @@ Use this skill when you need to run a charter critique using an external AI chat
 3. **Run the Critique on the External Chatbot**:
    * Paste the copied context into the target chatbot interface.
    * Verify that the chatbot acknowledges the multi-epistemic rules and task criteria.
-4. **Capture the Output**:
-   * Copy the chatbot's generated response (which contains the YAML metadata block, the 8 critique sections, and the Section 9 wiki contribution).
-   * Save it to `docs/charter_evolution/critiques/` following the naming convention:
-     `critique_[YYYYMMDD]_[MODEL]_[FOCUS]_v2.1.md`
-5. **Clean Up**:
-   * Add a row to `docs/charter_evolution/critiques/README.md` to update the logs.
+4. **Ingest the Response via Python**:
+   * Copy the raw response text from the external chatbot.
+   * Run the ingestion script from the repository root:
+     ```bash
+     python scripts/ingest_external_critique.py < response.txt
+     ```
+     *(Or run the script interactively and paste the content directly into standard input)*
+5. **Verify the Ingestion**:
+   * Confirm that the script automatically parsed the YAML metadata, created the critique file in `docs/charter_evolution/critiques/` with the correct naming convention, generated the JSON manifest, and added the new row to the index `docs/charter_evolution/critiques/README.md`.
+
