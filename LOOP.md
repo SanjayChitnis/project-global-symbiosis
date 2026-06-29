@@ -4,7 +4,7 @@
 This document defines the continuous execution loop for stress-testing, refining, and locking the Global Symbiosis Charter. It operationalizes the guidelines in [EXECUTION_ROADMAP_v1.0.md](file:///d:/project-global-symbiosis/docs/governance/EXECUTION_ROADMAP_v1.0.md) and [CHARTER_OF_OPERATIONS.md](file:///d:/project-global-symbiosis/docs/governance/CHARTER_OF_OPERATIONS.md).
 
 > [!IMPORTANT]
-> **Interim Review Mandate:** Until additional external human experts are formally onboarded into the Deliberation Circle, the Human Initiator (**@SanjayChitnis**) serves as the **sole reviewer and final arbiter** at each milestone gate in the loop.
+> **Interim Review Mandate:** Until additional external human experts are formally onboarded into the Deliberation Circle, the Human Initiator serves as the **sole reviewer and final arbiter** at each milestone gate in the loop.
 
 ---
 
@@ -19,7 +19,7 @@ This document defines the continuous execution loop for stress-testing, refining
 4. **Run your critique** following the 8-section structure and fill the YAML `run_metadata` block at the top.
 5. **Save your output** as `critique_[YYYYMMDD]_[MODEL]_[FOCUS]_v2.1.md` in `docs/charter_evolution/critiques/`.
 6. **Update the critiques index** — add one row to `docs/charter_evolution/critiques/README.md`.
-7. **Open a PR** tagged `@SanjayChitnis`. Do not push directly to `main`.
+7. **Open a PR** tagged for Project Steward review. Do not push directly to `main`.
 
 > See [AGENTS.md](file:///d:/project-global-symbiosis/.agents/AGENTS.md) for full quality standards and IDE neutrality rules.
 
@@ -125,7 +125,7 @@ Each critique wave requires at least **four model roles**. Assign models before 
 * **Action:** Aggregate critique files, identifying convergences (shared issues) and unresolved tensions.
 * **Output:** `docs/charter_evolution/SYNTHESIS_WAVE_[N].md`.
 * **Execution Command:** `python scripts/agentic_orchestrator.py synthesize`
-* **🚧 GATE 1 (Sanjay Review):** @SanjayChitnis reviews the synthesis and checks if any critical vulnerabilities were missed. Proceed only upon explicit approval.
+* **🚧 GATE 1 (Steward Review):** The Project Steward reviews the synthesis and checks if any critical vulnerabilities were missed. Proceed only upon explicit approval.
 
 ### Step 2.5: Emergent Profile Check *(new)*
 * **Context Ingestion Requirement:** After 3+ critique waves have accumulated, compare the argument clusters that are actually appearing in critiques against the pre-defined profile list in `docs/charter_evolution/epistemic_profiles/profiles.md`.
@@ -136,20 +136,20 @@ Each critique wave requires at least **four model roles**. Assign models before 
 ### Step 3: Polycentric Arbitration (Interim Mode)
 * **Context Ingestion Requirement:** Review the historical contexts of the disputing nodes and read previous resolutions in the [dissensus_ledger.md](file:///d:/project-global-symbiosis/docs/governance/dissensus_ledger.md). Evaluate the academic or systemic precedents for the proposed compromise (e.g., checking complexity science literature on multi-scale stability).
 * **Action:** Convoke arbitration on blocking issues.
-* **Interim Rule:** Because external experts are not yet active, @SanjayChitnis acts as the sole voice. Panel sortition and Quadratic Voting models are run in simulation, but final vetoes and credit weights are dictated by @SanjayChitnis.
+* **Interim Rule:** Because external experts are not yet active, the Human Initiator acts as the sole voice. Panel sortition and Quadratic Voting models are run in simulation, but final vetoes and credit weights are dictated by the Human Initiator.
 * **Dissensus Ledger:** Irreconcilable or healthy tensions (e.g., local coal use vs. global biospheric tipping point) are documented in [dissensus_ledger.md](file:///d:/project-global-symbiosis/docs/governance/dissensus_ledger.md) instead of being deleted.
-* **🚧 GATE 2 (Sanjay Review):** @SanjayChitnis signs off on the arbitration results and consensus compromises.
+* **🚧 GATE 2 (Steward Review):** The Project Steward signs off on the arbitration results and consensus compromises.
 
 ### Step 4: Draft Proposal & Diffs
 * **Context Ingestion Requirement:** Ingest the previous `proposal_v[PREVIOUS]_consolidated_draft.md` and the approved compromises from Step 3. Ensure that the new draft integrates these changes smoothly without breaking unchanged axioms.
 * **Action:** Translate compromises into clear charter diffs.
 * **Output:** `docs/charter_evolution/proposals/proposal_v[TARGET_VERSION]_consolidated_draft.md`.
-* **🚧 GATE 3 (Sanjay Review):** @SanjayChitnis reviews the raw markdown diffs to ensure the edits align with core intent.
+* **🚧 GATE 3 (Steward Review):** The Project Steward reviews the raw markdown diffs to ensure the edits align with core intent.
 
 ### Step 5: Validation Wave
 * **Action:** Run the critique prompt against the new draft proposal.
 * **Output:** Validation report verifying if previous vulnerabilities (e.g., vague definition of cognitive liberty) are successfully mitigated by the new guardrails.
-* **🚧 GATE 4 (Sanjay Review):** @SanjayChitnis reviews the validation logs.
+* **🚧 GATE 4 (Steward Review):** The Project Steward reviews the validation logs.
 
 ### Step 6: Lock & Tag
 * **Action:** Lock the new version as canonical.
@@ -157,7 +157,7 @@ Each critique wave requires at least **four model roles**. Assign models before 
   1. Archive the old prompt to `/docs/charter_evolution/archive/`.
   2. Promote the draft prompt to `docs/charter_evolution/active_prompt_v[NEW].md`.
   3. Commit and tag release `v[CHARTER_VERSION]-canonical`.
-* **🚧 GATE 5 (Sanjay Review):** @SanjayChitnis provides the final signoff, and locks the Git tag.
+* **🚧 GATE 5 (Final Signoff):** The Project Steward provides the final signoff, and locks the Git tag.
 
 ---
 

@@ -234,7 +234,7 @@ Once convergence is reached → **Lock V1.3 as CANONICAL** (tag in git)
 | **Individual Model** | Can propose critiques, identify tensions | Continuously | Via PR + labeled GitHub Issue |
 | **Human Domain Expert** | Provides targeted depositions on surfaced frictions | After critique wave | Asymmetric Async deposition |
 | **Polycentric Arbitration Mesh** (rotating panels of experts/nodes) | Arbitrates blocking tensions and approves V1.3 draft changes | Between waves | Sortition-selected panels; Quadratic Voting; documented dissent |
-| **@SanjayChitnis** (Steward) | Breaks ties; gates Phase transitions; curates which critiques matter | Asynchronously | Via GitHub decision logs |
+| **Project Steward** | Breaks ties; gates Phase transitions; curates which critiques matter | Asynchronously | Via GitHub decision logs |
 | **Community Comment** | Can object to decisions via Issues/Discussions; ask for reconsideration | Anytime | Documented; can request deliberation re-open |
 
 ### Blocking Criteria: What Prevents V1.3 Finalization?
