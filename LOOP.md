@@ -1,0 +1,154 @@
+# 🌀 Project Global Symbiosis: The Charter Evolution Loop
+## Top-Level Agentic & Human Orchestration Pipeline (v1.0)
+
+This document defines the continuous execution loop for stress-testing, refining, and locking the Global Symbiosis Charter. It operationalizes the guidelines in [EXECUTION_ROADMAP_v1.0.md](file:///d:/project-global-symbiosis/docs/governance/EXECUTION_ROADMAP_v1.0.md) and [CHARTER_OF_OPERATIONS.md](file:///d:/project-global-symbiosis/docs/governance/CHARTER_OF_OPERATIONS.md).
+
+> [!IMPORTANT]
+> **Interim Review Mandate:** Until additional external human experts are formally onboarded into the Deliberation Circle, the Human Initiator (**@SanjayChitnis**) serves as the **sole reviewer and final arbiter** at each milestone gate in the loop.
+
+---
+
+## 📚 DEEP RESEARCH & AUDIT TRAIL INGESTION PROTOCOL
+
+To ensure continuity of the charter's development and avoid repeating resolved debates, **every agent and human collaborator must execute a Context Ingestion Gate before performing any step of the loop.**
+
+Before writing new critiques, synthesis logs, or draft proposals, the agent must perform the following research checklist:
+1. **Audit Trail Review:** Scan all files in `/docs/charter_evolution/critiques/` and `/docs/charter_evolution/proposals/` in chronological order to understand what prior models have flagged, proposed, and debated.
+2. **Dissensus Ledger Check:** Scan `/docs/governance/dissensus_ledger.md` to see which tensions were preserved, what compromises were reached, and what metrics are currently monitored.
+3. **Canonical Profile Review:** Check `/docs/charter_evolution/epistemic_profiles/profiles.md` to ensure correct alignment with target knowledge traditions.
+4. **Literature Lookup (SOTA Verification):** When refining axioms or adding guardrails (e.g., biospheric limits or data encryption rules), query scientific preprints, complexity theory papers, or cultural sociology references (using tools like Europe PMC, OpenAlex, arXiv) to ensure the concepts are grounded in rigorous academic literature rather than superficial definitions.
+
+---
+
+## 🔁 THE SIX-STEP EVOLUTION CYCLE
+
+```
+      ┌─────────────────────────────────────────────────────────┐
+      │  Step 1: Critique Wave                                  │
+      │  Deploy AI Swarm using docs/charter_evolution/active_*  │
+      └──────────────────────────┬──────────────────────────────┘
+                                 │
+                                 ▼
+      ┌─────────────────────────────────────────────────────────┐
+      │  Step 2: Aggregate & Synthesize                         │
+      │  Generate SYNTHESIS_WAVE_N.md                           │
+      └──────────────────────────┬──────────────────────────────┘
+                                 │
+                                 ▼  🚧 [GATE 1: @SanjayChitnis Review]
+      ┌─────────────────────────────────────────────────────────┐
+      │  Step 3: Polycentric Arbitration                        │
+      │  Assemble Panel / run QV (Interim: @SanjayChitnis only)  │
+      └──────────────────────────┬──────────────────────────────┘
+                                 │
+                                 ▼  🚧 [GATE 2: @SanjayChitnis Review]
+      ┌─────────────────────────────────────────────────────────┐
+      │  Step 4: Draft Proposal & Diffs                         │
+      │  Generate proposals/proposal_vX.Y_draft.md              │
+      └──────────────────────────┬──────────────────────────────┘
+                                 │
+                                 ▼  🚧 [GATE 3: @SanjayChitnis Review]
+      ┌─────────────────────────────────────────────────────────┐
+      │  Step 5: Validation Wave                                │
+      │  Re-deploy swarm to check new draft limits              │
+      └──────────────────────────┬──────────────────────────────┘
+                                 │
+                                 ▼  🚧 [GATE 4: @SanjayChitnis Review]
+      ┌─────────────────────────────────────────────────────────┐
+      │  Step 6: Lock & Tag Canonical                           │
+      │  Tag git release; promote draft prompt to active        │
+      └─────────────────────────────────────────────────────────┘
+                                    🚧 [GATE 5: @SanjayChitnis Final Signoff]
+```
+
+---
+
+## 🗺️ PHASE-TO-STEP CROSS-REFERENCE
+
+This loop operationalizes the phases defined in [EXECUTION_ROADMAP_v1.0.md](file:///d:/project-global-symbiosis/docs/governance/EXECUTION_ROADMAP_v1.0.md). Each step maps to a roadmap phase:
+
+| Loop Step | ROADMAP Phase | Key Deliverable |
+|-----------|---------------|-----------------|
+| Step 1: Critique Wave | Phase 2 (§2.1, §2.2) | critique files + `MANIFEST.json` per run |
+| Step 2: Synthesis | Phase 2 (§2.3) | `SYNTHESIS_WAVE_N.md` + Epistemic Balance Sheet |
+| Step 2.5: Emergent Profile Check | Phase 2 (new) | Profile clustering audit — are unlisted profiles forming? |
+| Step 3: Polycentric Arbitration | Phase 3 (§3.1, §3.2) | `DELIBERATION_LOG_WAVE_N.md` |
+| Step 4: Draft Proposal & Diffs | Phase 3 (§3.3) | `proposal_vX.Y_consolidated_draft.md` |
+| Step 5: Validation Wave | Phase 4 (§4.1) | validation critique files + red-team injection |
+| Step 6: Lock & Tag | Phase 4 (§4.2) | git tag + archived prompt |
+
+---
+
+## 🤖 MODEL ROSTER (Wave Assignments)
+
+Each critique wave requires at least **four model roles**. Assign models before starting each wave and log them in the wave's `MANIFEST.json`:
+
+| Role | Primary Model | Focus |
+|------|--------------|-------|
+| **Critique Generalist** | Claude Sonnet 4.6 | Semantic vulnerability + temporal/scale analysis |
+| **Power & Enforcement Adversary** | Open-weights (Llama 3.x or Mistral) | Implementation red flags, enforcement gaps, power analysis |
+| **Cultural Coherence Examiner** | Gemini Flash | Cross-tradition incoherence, epistemic colonization |
+| **Red-Team Injector** | Any capable model | Explicit instruction: *"Assume the prior synthesis is wrong in one major way. What is it?"* |
+| **Synthesis Aggregator** | Claude Sonnet 4.6 | Runs `agentic_orchestrator.py synthesize` after all critiques are in |
+
+> [!NOTE]
+> The Red-Team Injector role is **mandatory in every wave**, not just as a final post-lock step. It specifically critiques the prior wave's `SYNTHESIS_WAVE_N.md`, not the baseline charter — this prevents groupthink from calcifying between waves.
+
+---
+
+## 🛠️ MILESTONE CHECKPOINTS & ARBITRATION RULES
+
+### Step 1: Critique Wave
+* **Context Ingestion Requirement:** The executing agent must read all prior critique files in `docs/charter_evolution/critiques/` to identify previously flagged vulnerabilities and ensure the new critique builds on top of the existing debate rather than repeating it.
+* **Action:** Launch AI agents (via different IDEs or the orchestrator script) using the current [active_prompt_vX.Y.md](file:///d:/project-global-symbiosis/docs/charter_evolution/active_prompt_v2.1.md).
+* **Naming Output:** `docs/charter_evolution/critiques/critique_[YYYYMMDD]_[MODEL]_[FOCUS]_v[PROMPT_VERSION].md`.
+* **Execution Command:** `python scripts/agentic_orchestrator.py pilot --model [MODEL_NAME] --focus [FOCUS]`
+
+### Step 2: Synthesis
+* **Context Ingestion Requirement:** The synthesis engine must analyze all current wave critiques and cross-reference them with the previous wave's synthesis (e.g. `SYNTHESIS_WAVE_N-1.md`) to verify if past issues are persisting or evolving.
+* **Action:** Aggregate critique files, identifying convergences (shared issues) and unresolved tensions.
+* **Output:** `docs/charter_evolution/SYNTHESIS_WAVE_[N].md`.
+* **Execution Command:** `python scripts/agentic_orchestrator.py synthesize`
+* **🚧 GATE 1 (Sanjay Review):** @SanjayChitnis reviews the synthesis and checks if any critical vulnerabilities were missed. Proceed only upon explicit approval.
+
+### Step 2.5: Emergent Profile Check *(new)*
+* **Context Ingestion Requirement:** After 3+ critique waves have accumulated, compare the argument clusters that are actually appearing in critiques against the pre-defined profile list in `docs/charter_evolution/epistemic_profiles/profiles.md`.
+* **Action:** Identify whether any unlisted traditions or frameworks are organically emerging as significant critique lenses. If so, propose a new profile entry via the standard PR process.
+* **Output:** A note appended to `SYNTHESIS_WAVE_N.md` under the heading `## Emergent Profile Candidates`.
+* **Theoretical Basis:** Inspired by Talk to the City (T3C) methodology — pre-defined profiles are working hypotheses, not ground truth. The dissensus data should be allowed to suggest new ones.
+
+### Step 3: Polycentric Arbitration (Interim Mode)
+* **Context Ingestion Requirement:** Review the historical contexts of the disputing nodes and read previous resolutions in the [dissensus_ledger.md](file:///d:/project-global-symbiosis/docs/governance/dissensus_ledger.md). Evaluate the academic or systemic precedents for the proposed compromise (e.g., checking complexity science literature on multi-scale stability).
+* **Action:** Convoke arbitration on blocking issues.
+* **Interim Rule:** Because external experts are not yet active, @SanjayChitnis acts as the sole voice. Panel sortition and Quadratic Voting models are run in simulation, but final vetoes and credit weights are dictated by @SanjayChitnis.
+* **Dissensus Ledger:** Irreconcilable or healthy tensions (e.g., local coal use vs. global biospheric tipping point) are documented in [dissensus_ledger.md](file:///d:/project-global-symbiosis/docs/governance/dissensus_ledger.md) instead of being deleted.
+* **🚧 GATE 2 (Sanjay Review):** @SanjayChitnis signs off on the arbitration results and consensus compromises.
+
+### Step 4: Draft Proposal & Diffs
+* **Context Ingestion Requirement:** Ingest the previous `proposal_v[PREVIOUS]_consolidated_draft.md` and the approved compromises from Step 3. Ensure that the new draft integrates these changes smoothly without breaking unchanged axioms.
+* **Action:** Translate compromises into clear charter diffs.
+* **Output:** `docs/charter_evolution/proposals/proposal_v[TARGET_VERSION]_consolidated_draft.md`.
+* **🚧 GATE 3 (Sanjay Review):** @SanjayChitnis reviews the raw markdown diffs to ensure the edits align with core intent.
+
+### Step 5: Validation Wave
+* **Action:** Run the critique prompt against the new draft proposal.
+* **Output:** Validation report verifying if previous vulnerabilities (e.g., vague definition of cognitive liberty) are successfully mitigated by the new guardrails.
+* **🚧 GATE 4 (Sanjay Review):** @SanjayChitnis reviews the validation logs.
+
+### Step 6: Lock & Tag
+* **Action:** Lock the new version as canonical.
+* **Output:**
+  1. Archive the old prompt to `/docs/charter_evolution/archive/`.
+  2. Promote the draft prompt to `docs/charter_evolution/active_prompt_v[NEW].md`.
+  3. Commit and tag release `v[CHARTER_VERSION]-canonical`.
+* **🚧 GATE 5 (Sanjay Review):** @SanjayChitnis provides the final signoff, and locks the Git tag.
+
+---
+
+## 🔧 MULTI-IDE / MULTI-AGENT SYNCHRONIZATION RULES
+
+When multiple developer environments (e.g., Google Antigravity, Cursor, VS Code with Copilot, Claude Code) are accessing this repository:
+1. **Never write IDE-specific settings:** Do not commit configurations to `.vscode/`, `.idea/`, or local MCP server specifications.
+2. **Synchronize via git pull:** Always execute `git pull` before starting a critique wave or arbitration run to ensure all prior critiques and logs are ingested.
+3. **Follow the Naming Conventions:** Refer to [NAMING_CONVENTIONS.md](file:///d:/project-global-symbiosis/docs/governance/NAMING_CONVENTIONS.md) for branch names and file names to prevent overwrite collisions during parallel runs.
+4. **Generate MANIFEST.json per run:** Every execution of `agentic_orchestrator.py pilot` must produce a `MANIFEST.json` in the critique output directory recording: `prompt_version`, `baseline_version`, `prior_critiques_ingested`, `model_id`, `epistemic_profiles_invoked`, and `timestamp`. This is the audit trail — without it, lineage is unverifiable.
+5. **Context Integrity Check:** Before ingesting prior critiques, verify they contain the 8-section structure defined in `active_prompt_v2.1.md`. Malformed critiques must be flagged and excluded from aggregation to prevent cascade bias.

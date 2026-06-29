@@ -13,6 +13,8 @@ collision as the *core value generator*—not a problem to resolve.
 foundational axioms through the lenses of different knowledge traditions. The goal is not 
 consensus, but *resilience through transparent tension mapping*.
 
+> **Operational Implementation**: The step-by-step execution of Phases 2–4 below is governed by **[LOOP.md](file:///d:/project-global-symbiosis/LOOP.md)**, which defines the critique wave cycle, arbitration checkpoints, and @SanjayChitnis review gates. Read LOOP.md before executing any phase.
+
 ---
 
 ## PHASE 1: INFRASTRUCTURE & SETUP (Weeks 1-2)

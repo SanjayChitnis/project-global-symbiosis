@@ -129,6 +129,29 @@ You should analyze the baseline from within, and in tension with, profiles such 
 Structure your response to address the following sections. **Explicitly label which epistemic 
 profiles you're invoking for each critique.** Let them disagree.
 
+> **MACHINE-READABLE SCHEMA BLOCK (Required — fill before prose output)**
+> 
+> Output this YAML block verbatim at the top of your response, before any prose. It allows the orchestrator to validate your output, extract epistemic balance data, and maintain the audit trail. Honest estimates only.
+> 
+> ```yaml
+> run_metadata:
+>   model_id: "<your model identifier, e.g. claude-sonnet-4-6>"
+>   prompt_version: "v2.1"
+>   baseline_version: "v1.2"
+>   timestamp: "<ISO 8601>"
+>   prior_critiques_ingested:
+>     - "<filename or 'none'>"
+>   epistemic_profiles_invoked:
+>     - profile: "<Profile Name>"
+>       approximate_weight_pct: <1-100>
+>   sections_included: [1, 2, 3, 4, 5, 6, 7, 8]
+>   blocking_tensions_flagged: <integer>
+>   new_profiles_suggested:
+>     - "<name or 'none'>"
+> ```
+
+
+
 ### 1. SEMANTIC VULNERABILITY AUDIT
 - Where are terms vague enough that an unaligned superintelligence could exploit them?
 - **From Western Rationalism**: Define "cognitive liberty" formally. How is it measurable?

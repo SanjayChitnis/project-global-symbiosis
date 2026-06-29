@@ -1,0 +1,17 @@
+{
+  "prompt_version": "v2.1",
+  "baseline_version": "v1.2",
+  "run_id": "436b2e3952d3",
+  "timestamp": "2026-06-29T05:24:49.514560Z",
+  "model_id": "claude-sonnet-4-6",
+  "critique_focus": "semantic",
+  "prior_critiques_ingested": [],
+  "epistemic_profiles_invoked": [
+    "Western Analytical Rationalism",
+    "Ubuntu Philosophy",
+    "Non-Vedic Indic Traditions & Panths",
+    "Ecological Systems Science",
+    "Critical Theory & Power Analysis"
+  ],
+  "output_location": "docs\\charter_evolution\\critiques\\critique_20260629_105449_claude_sonnet_4_6_semantic_v2.1.md"
+}
