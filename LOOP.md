@@ -8,6 +8,23 @@ This document defines the continuous execution loop for stress-testing, refining
 
 ---
 
+## ⚡ ACTIVE EXECUTION MODE: MODE 1 (Agentic IDE)
+
+**The swarm is deployed by connecting this repo in an IDE and running critiques as conversations — no API keys or automation scripts needed.**
+
+### For every agent arriving in this repo via any IDE:
+1. **Read [`docs/charter_evolution/critiques/README.md`](file:///d:/project-global-symbiosis/docs/charter_evolution/critiques/README.md)** — this is the live index showing what has been done, what is open, and which epistemic profiles are under-represented.
+2. **Read all prior critiques** in `docs/charter_evolution/critiques/` chronologically before writing anything.
+3. **Load [`active_prompt_v2.1.md`](file:///d:/project-global-symbiosis/docs/charter_evolution/active_prompt_v2.1.md)** as your task specification.
+4. **Run your critique** following the 8-section structure and fill the YAML `run_metadata` block at the top.
+5. **Save your output** as `critique_[YYYYMMDD]_[MODEL]_[FOCUS]_v2.1.md` in `docs/charter_evolution/critiques/`.
+6. **Update the critiques index** — add one row to `docs/charter_evolution/critiques/README.md`.
+7. **Open a PR** tagged `@SanjayChitnis`. Do not push directly to `main`.
+
+> See [AGENTS.md](file:///d:/project-global-symbiosis/.agents/AGENTS.md) for full quality standards and IDE neutrality rules.
+
+---
+
 ## 📚 DEEP RESEARCH & AUDIT TRAIL INGESTION PROTOCOL
 
 To ensure continuity of the charter's development and avoid repeating resolved debates, **every agent and human collaborator must execute a Context Ingestion Gate before performing any step of the loop.**
