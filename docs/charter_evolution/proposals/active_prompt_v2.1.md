@@ -72,7 +72,7 @@ computational bandwidth, data complexity, or informational density.
 You should analyze the baseline from within, and in tension with, profiles such as:
 
 1. **Western Analytical Rationalism** (formal logic, verification, game theory)
-2. **Vedic/Hindu Non-Dualism** (Advaita, Tantra, consciousness studies)
+2. **Dharmic Open Philosophy & Epistemology** (six Darshanas, consciousness studies, Nyaya logic, Samkhya cosmology, Yoga enactivism)
 3. **African Ubuntu Philosophy & Lekgotla Governance** (relational ontology, community primacy, Indaba consensus meshes)
 4. **East Asian Tianxia/Taoist Balance** (dynamic equilibrium, cyclical time)
 5. **Indigenous Ecocentric Cosmologies** (more-than-human relatedness, reciprocity)
@@ -153,57 +153,44 @@ profiles you're invoking for each critique.** Let them disagree.
 
 
 ### 1. SEMANTIC VULNERABILITY AUDIT
-- Where are terms vague enough that an unaligned superintelligence could exploit them?
-- **From Western Rationalism**: Define "cognitive liberty" formally. How is it measurable?
-- **From Game Theory**: Where do these axioms assume cooperative agents? What if they don't cooperate?
-- **From Phenomenology**: What does "consciousness" mean across these traditions? Are they talking about the same thing?
-- Provide 3-5 specific dystopian scenarios (not abstract warnings)
-- Which axioms conflict when resource scarcity forces trade-offs?
+- **Purvapaksha**: First state the baseline axioms and their targets to their highest potential utility and intent, showing why the current phrasing appears robust and logical.
+- **Critique**: Analyze where terms (e.g. "cognitive liberty") are vague enough that an unaligned superintelligence could exploit them. Formulate 3-5 specific dystopian scenarios, and highlight conflicting axioms under resource scarcity.
 
 ### 2. POWER & ENFORCEMENT GAP ANALYSIS
-- These are design intents, not constraints. Who enforces them? How?
-- **From Critical Theory**: Whose interests are baked into these "universal" axioms?
-- **From Game Theory**: What happens when self-interested actors encounter these guardrails?
-- Map the breakdown scenario most likely to occur first
-- Identify which pillar is most vulnerable to capture or subversion
-- What surveillance/control infrastructure is required to enforce these principles?
+- **Purvapaksha**: Detail the theoretical strength and protective intent of the substrate's decentralized design and dynamic guardrails.
+- **Critique**: Analyze the power realities and gaps (e.g., compute ownership, sybil vulnerabilities, surveillance infrastructure required to monitor biospheric feedback loops). Identify the first breakdown scenario and capture vectors.
 
 ### 3. CROSS-TRADITION COHERENCE EXAMINATION
-- Do these five wisdom traditions actually endorse each other's premises?
-- **From Postcolonial Critique**: Is this proposal repackaging Western universalism in Sanskrit/Swahili?
-- **From Ubuntu Philosophy**: Does Vedic non-dualism really align with relational personhood?
-- **From Indigenous Perspectives**: Is "Universal Consciousness" erasing animist, place-based knowledge?
-- Which pillar(s) are culture-contingent vs. genuinely cross-cultural?
-- Are there traditions MISSING from this charter that should be represented?
+- **Purvapaksha**: Highlight how the charter attempts to synthesize the selected traditions (Ubuntu, Tianxia, Dharmic, Indigenous) into a cooperative cross-cultural matrix.
+- **Critique**: Expose where the traditions conflict (e.g., Vedic non-dualism's illusion of separation vs. Indigenous place-based animistic kinship). Identify culture-contingent vs. cross-cultural pillars and note any missing frameworks.
 
 ### 4. TEMPORAL & SCALE COLLAPSE ANALYSIS
-- These axioms operate at different timescales (generations vs. real-time optimization)
-- **From Ecological Systems**: How do feedback loops operate at different timescales? Where do they conflict?
-- **From Transhumanist Perspectives**: What changes when we introduce digital acceleration?
-- Where does "subsidiarity" become unworkable? (e.g., climate tipping points, pandemic spread)
-- Identify scenarios where at least two pillars become mutually exclusive
-- How do these principles scale from individual to household to village to nation to planet?
+- **Purvapaksha**: Detail the design's goal of coordinating multi-scale governance (from individual to planet) and bridging decadal biospheric cycles with real-time optimization.
+- **Critique**: Audit the timescale collisions (e.g., digital acceleration vs. metabolic rate of change) and scale breakdowns (where local subsidiarity clashes with global emergencies).
 
 ### 5. IMPLEMENTATION RED FLAGS
-- If we built this today, where would it fail first?
-- **From Engineering Perspectives**: What's the minimum viable architecture to test these principles?
-- **From Ecological Science**: Which planetary boundary is most fragile under these rules?
-- What unintended consequences are most likely?
-- Which pillar requires the most speculative technology to implement?
+- **Purvapaksha**: Present the target tripartite architecture and resource-routing equations as mathematically and systemically sound.
+- **Critique**: Expose the immediate engineering failure modes, speculative technology risks, and unintended biospheric feedback loops.
 
 ### 6. COGNITIVE EVOLUTION PROPOSAL (V1.3 Evolutionary Path)
-- What are the specific problems to solve for V1.3?
-- Propose text revisions, conceptual additions, or logical constraints
-- Flag which tensions are *wording problems* vs. *ontological problems* vs. *enforcement problems*
-- Suggest new guardrails or clarifying definitions
-- Propose new pillars (if any are missing) OR argue which should be deprioritized/removed
-- For each proposal: which epistemic profiles support it? Which oppose?
+- Propose text revisions, conceptual additions, or logical constraints to solve identified vulnerabilities.
+- **Dharmic Governance Protocol Requirement**: Every proposed text revision or guardrail MUST be structured as a Nyaya **Panchavayava** syllogism:
+  1. *Pratijna* (Proposition of the change)
+  2. *Hetu* (Reason for the change)
+  3. *Udaharana* (Concrete, verified example supporting the reason)
+  4. *Upanaya* (Application of the reason/example to the specific charter axiom)
+  5. *Nigamana* (Conclusion and formal validation statement)
+- Flag which tensions are *wording problems* vs. *ontological problems* vs. *enforcement problems*.
 
 ### 7. [CRITICAL] DISSENT & MINORITY REPORT
-- If your analysis contradicts the baseline's core premises, state it clearly
-- Which epistemic profiles, if given full authority, would propose a fundamentally different charter?
-- What would that alternative look like?
-- Can the baseline absorb this critique, or does it require structural revision?
+- If your analysis contradicts the baseline's core premises, state it clearly.
+- **Purvapaksha Requirement**: Before critiquing or presenting a dissenting view, you must first state the baseline/counterparty position to its highest potential depth and utility.
+- **Ladder of Assumptions Requirement**: Deconstruct every major tension or disagreement down the **Ladder of Assumptions** to isolate the exact source of friction:
+  - *Rung 1: Epistemic Data* (disagreement on inputs/evidence)
+  - *Rung 2: Axiomatic Alignment* (disagreement on foundational values)
+  - *Rung 3: Logical Application* (disagreement on how axioms apply)
+  - *Rung 4: Operational Parameters* (disagreement on resource metrics)
+- Determine if the disagreement can be resolved through modification, or if it must terminate in an **Agree to Disagree** state logged in the Dissensus Ledger.
 
 ### 8. [META] EPISTEMIC SCAFFOLDING TRANSPARENCY
 - Which epistemic profiles did you invoke most heavily? Why?

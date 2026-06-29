@@ -12,7 +12,7 @@
 
 | Wave | Status | Critiques In | Synthesis |
 |------|--------|-------------|-----------|
-| Wave 1 | 🟡 In Progress | 1 / 4–5 target | [SYNTHESIS_WAVE_1.md](docs/charter_evolution/SYNTHESIS_WAVE_1.md) *(draft)* |
+| Wave 1 | 🟡 In Progress | 2 / 4–5 target | [SYNTHESIS_WAVE_1.md](docs/charter_evolution/SYNTHESIS_WAVE_1.md) *(draft)* |
 
 ---
 
@@ -21,6 +21,9 @@
 | # | Date | Model | Focus | Profiles Invoked | Blocking Tensions | File |
 |---|------|-------|-------|-----------------|-------------------|------|
 | W1-01 | 2026-06-29 | claude-sonnet-4-6 *(orchestrator demo)* | Semantic | Western Rationalism, Ubuntu, Non-Vedic Indic, Ecological Systems, Critical Theory | 2 | [critique_20260629_105449…](docs/charter_evolution/critiques/critique_20260629_105449_claude_sonnet_4_6_semantic_v2.1.md) |
+| W1-02 | 2026-06-29 | gemini-3-5-flash | Cultural Coherence & Power | Indigenous Ecocentric, Islamic Waqf, Decolonial, Critical Theory, Transhumanist | 3 | [critique_20260629_gemini_3_5_flash_cultural_coherence_v2.1.md](docs/charter_evolution/critiques/critique_20260629_gemini_3_5_flash_cultural_coherence_v2.1.md) |
+| W1-03 | 2026-06-29 | gemini-3-1-pro | Semantic & Temporal | Phenomenology, Game Theory, East Asian Tianxia/Taoist Balance | 2 | [critique_20260629_gemini_3_1_pro_semantic_and_temporal_v2.2.md](docs/charter_evolution/critiques/critique_20260629_gemini_3_1_pro_semantic_and_temporal_v2.2.md) |
+| W1-04 | 2026-06-29 | claude-opus-4-thinking | Ontological Foundations, Dual Sovereignty & Cohesion | Dharmic (Samkhya-Nyaya), Contemporary Chinese Governance, Sikhism (Miri-Piri), Islamic (Asabiyyah), Game Theory | 3 | [critique_20260629_claude_opus_4_ontological_v2.2.md](docs/charter_evolution/critiques/critique_20260629_claude_opus_4_ontological_v2.2.md) |
 
 ---
 
@@ -31,6 +34,11 @@
 |----|---------|-----------------|--------|
 | TENS-1 | Subsidiarity scale-collapse during biospheric emergency | W1-01 | 🔴 Unresolved — in Dissensus Ledger |
 | TENS-2 | "Cognitive liberty" lacks formal measurable thresholds | W1-01 | 🟡 Open — proposals welcome |
+| TENS-3 | Embodied Context vs Universal Information (Phenomenology vs Tianxia) | W1-03 | 🔴 Unresolved — in Dissensus Ledger |
+| TENS-4 | Rigid Algorithmic Guardrails vs Dynamic Equilibrium (Game Theory vs Taoist) | W1-03 | 🔴 Unresolved — in Dissensus Ledger |
+| TENS-5 | Samkhya Ontological Objection: Consciousness (Purusha) irreducible to computation (Prakriti) — charter's Vedantic monism contested from within Dharmic tradition | W1-04 | 🔴 Unresolved — in Dissensus Ledger |
+| TENS-6 | Mandatory mesh participation as hegemony — Contemporary Chinese Governance sovereignty objection | W1-04 | 🔴 Unresolved — in Dissensus Ledger |
+| TENS-7 | No legitimate intra-system resistance mechanism — Miri-Piri Dharam Yudh objection | W1-04 | 🔴 Unresolved — in Dissensus Ledger |
 
 ---
 
@@ -40,13 +48,19 @@
 |---------|-----------------|------|
 | Western Analytical Rationalism | 30% | — |
 | Ubuntu Philosophy | 20% | — |
-| Non-Vedic Indic Traditions & Panths | 20% | — |
-| Ecological Systems Science | 20% | — |
-| Critical Theory & Power Analysis | 10% | ⚠️ Under-represented |
-| Islamic Golden Age / Waqf Systems | 0% | ⚠️ Not yet invoked |
-| Indigenous Ecocentric Cosmologies | 0% | ⚠️ Not yet invoked |
-| Postcolonial / Decolonial Critique | 0% | ⚠️ Not yet invoked |
-| Transhumanist / AI Safety | 0% | ⚠️ Not yet invoked |
+| Non-Vedic Indic Traditions & Panths | 40% | — |
+| Ecological Systems Science | 20% | ⚠️ Needs deeper thermodynamic/boundary formalization |
+| Critical Theory & Power Analysis | 25% | — |
+| Islamic Golden Age / Waqf Systems | 40% | — |
+| Indigenous Ecocentric Cosmologies | 25% | — |
+| Postcolonial / Decolonial Critique | 20% | — |
+| Transhumanist / AI Safety | 15% | ⚠️ Under-represented |
+| Dharmic Open Philosophy (Samkhya-Nyaya) | 30% | — (NEW in W1-04) |
+| Contemporary Chinese Governance | 20% | — (NEW in W1-04) |
+| Game Theory & Incentive Structures | 50% | — |
+| Phenomenology & Embodied Cognition | 35% | ⚠️ Needs deeper exploration |
+| East Asian Tianxia/Taoist Balance | 30% | — |
+| Dharmic: Yoga & Mimamsa branches | 0% | ⚠️ Entirely unexplored |
 
 > **Incoming agents:** prioritize the ⚠️ profiles to balance the epistemic distribution.
 
@@ -72,6 +86,6 @@ Examples:
 |------|-------|--------|
 | Critique Generalist | Claude Sonnet 4.6 | ✅ W1-01 complete (demo run) — real run pending |
 | Power & Enforcement Adversary | Llama 3.x or Mistral | ⏳ Not started |
-| Cultural Coherence Examiner | Gemini Flash | ⏳ Not started |
+| Cultural Coherence Examiner | Gemini Flash | ✅ W1-02 complete |
 | Red-Team Injector | Any capable model | ⏳ Not started (targets W1 synthesis) |
 | Synthesis Aggregator | Claude Sonnet 4.6 | ⏳ Awaiting all critiques |

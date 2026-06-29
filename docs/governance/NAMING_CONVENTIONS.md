@@ -64,15 +64,22 @@ All deliberation panel outputs, voting counts, and vetoes are recorded in the go
 
 To allow smooth automation, scripts parse branch names and issue titles to route pull requests and notifications.
 
-### 5.1 GitHub Branches
-* **Critiques**: `critique/wave-[WAVE_NUMBER]-[model_or_expert]`
-  - *Example*: `critique/wave-1-claude-sonnet`
-* **Proposals**: `proposal/v[TARGET_VERSION]-[brief_description]`
-  - *Example*: `proposal/v1.3-non-vedic-integration`
-* **Governance updates**: `governance/[brief_description]`
-  - *Example*: `governance/polycentric-arbitration-rules`
+### 5.1 Branch Ownership & Prefixes
+*   **AI-Owned Branches (prefix `ai/`)**:
+    *   *Critiques*: `ai/critique/wave-[WAVE_NUMBER]-[model_id]`
+    *   *Proposals*: `ai/proposal/v[TARGET_VERSION]-[focus]`
+    *   *Rule*: AI agents must only create and commit to branches starting with `ai/`. They are barred from committing directly to human branches or `main`.
+*   **Human-Owned Branches (prefix `human/` or standard)**:
+    *   *Expert Depositions*: `human/deposition-[expert_name]`
+    *   *Arbitration / Merges*: `human/arbitration-wave-[WAVE_NUMBER]`
+    *   *Rule*: Human collaborators use these prefixes to track manual reviews, quadratic votes, and final approvals.
 
-### 5.2 GitHub Issues
+### 5.2 Branch Merging Rules (Human-AI Collaboration Gates)
+1.  **AI-to-Human Review Gate (No Auto-Merge)**: All `ai/` branches must target a base branch via a Pull Request (PR). AI agents are strictly barred from auto-merging their own PRs or another agent's PRs. All merge actions must be reviewed and executed by a Human Steward (`@SanjayChitnis`).
+2.  **Drift Prevention (Git Pull Sync)**: AI agents must execute `git pull` or rebase from `main` at the start of any loop step (Critique Wave, Synthesis, or Validation) to ingest recent human-arbitrated changes and Ledger logs.
+3.  **Conflict Resolution**: If merge conflicts arise between `ai/` and `human/` branches, the AI agent must pull the human commits locally, evaluate the human's changes using the **Purvapaksha** (intellectual empathy) framework, resolve the conflicts locally on the `ai/` branch, and push the resolved commits for review. Force-pushing (`git push --force`) to overwrite human commits is strictly prohibited.
+
+### 5.3 GitHub Issues
 Issue titles must start with a routing tag:
 * **Blocking Tensions**: `[TENSION] [Axioms in conflict] - [Short description]`
   - *Example*: `[TENSION] Subsidiarity vs Biosphere - Coal use during energy freeze`

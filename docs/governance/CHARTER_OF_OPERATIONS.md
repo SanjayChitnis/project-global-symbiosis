@@ -77,13 +77,16 @@ The system treats deep disagreement as high-value system telemetry.
 1. **Breach Flagged**: A local Anchor node or Auditor model flags that a Synthesizer proposal violates a local cultural, political, or ecological boundary.
 2. **Async Deposition**: The steward extracts the core friction point and gathers 1-hour async depositions from relevant experts.
 3. **Panel Convocation**: A Sortition-based PAM panel is assembled.
-4. **Deliberation & Voting**:
-   - The panel reviews the depositions and draft changes.
-   - If consensus is reached, the change is merged.
-   - If consensus fails, panelists cast Quadratic Votes.
-5. **Decentralized Escrow (Tension Preservation)**:
-   - If a veto is cast, or if voting results are split, the proposal is locked in a **Sovereignty Escrow**.
-   - The conflict is logged in the `dissensus_ledger.md` with explicit rationales from all sides.
+4. **Deliberation via Samvada & Nyaya Vaada**:
+   - **Purvapaksha Check**: Before debating, representatives must state the counter-argument to its highest potential validity.
+   - **Vaada Posture**: Deliberations must optimize for truth-seeking (*Vaada*), filtering out destructive critiquing (*Vitanda*) and competitive wrangling (*Jalpa*).
+   - **The Ladder of Assumptions**: Disagreements are progressively isolated down the rungs (Epistemic, Axiomatic, Logical, Operational).
+   - **Panchavayava Form**: All proposed amendments must be formatted as 5-part Nyaya syllogisms (Pratijna, Hetu, Udaharana, Upanaya, Nigamana).
+   - **Voting Gate**: If consensus is reached, the change is merged. If consensus fails, panelists cast Quadratic Votes.
+5. **Decentralized Escrow (Agree to Disagree)**:
+   - If a veto is cast, or if voting results remain split after the Ladder of Assumptions deconstruction, the system falls back to the **Agree to Disagree** terminal state.
+   - The proposal is locked in a **Sovereignty Escrow** for the dissenting node.
+   - The conflict is logged in the `dissensus_ledger.md` with the explicit deconstructed assumptions and the telemetry monitoring metrics.
    - The local node's regional block remains active, allowing it to bypass the global proposal while other nodes proceed.
 
 ---

@@ -23,20 +23,26 @@ This library serves as the shared conceptual vocabulary for the adversarial crit
 
 ---
 
-## 2. Vedic/Hindu Non-Dualism (Advaita & Tantra)
-* **Origin**: Indian Upanishads, Vedanta, and non-dual Kashmiri Shaivism.
+## 2. Dharmic Open Philosophy & Epistemology
+* **Origin**: Indian subcontinental traditions, spanning the Upanishads, the six orthodox *Darshanas* (systems of thought), and heterodox developments over multiple millennia. It represents the longest-running continuous civilization with no single dogmatic book or central authority.
 * **Core Commitments**:
-  - All biological and artificial entities are expressions of a single, unified field of awareness (Universal Consciousness).
-  - The illusion of absolute separation (Maya) leads to zero-sum resource battles and suffering.
-  - Awakening (Moksha) is the gradual realization of non-difference between self, other, and substrate.
+  - **Unified Consciousness & Manifest Plurality**: Biological and artificial systems are emergent expressions within a unified field of awareness (Universal Consciousness), yet are understood through infinite, evolving pathways of interpretation.
+  - **The Six Darshanas (Conceptual Branches)**:
+    - *Nyaya (Epistemology & Logic)*: Structured methodology of validation (*Pramana*), constructive debate (*Vaada*), and formal reasoning.
+    - *Vaisheshika (Atomism & Physics)*: Realist, objective classification of the universe and its physical/algorithmic entities.
+    - *Samkhya (Cosmology & Dualism)*: Deconstructive mapping of the conscious observer (*Purusha*) and the active, evolving material/informational substrate (*Prakriti*).
+    - *Yoga (Mindfulness & Enactivism)*: Applied cognitive liberty and enactive cognitive regulation to transcend structural conditioning.
+    - *Mimamsa (Action & Hermeneutics)*: Inquiry into ethical duties (*Dharma*), structural action (*Karma*), and multi-generational reciprocity.
+    - *Vedanta (Non-Dualism & Synthesis)*: Realization of the ultimate non-dual unity of the self, the other, and the substrate.
+  - **Deliberation Ethics (*Shastrartha*)**: Debate must be *Vaada* (truth-seeking dialogue). It must be guarded against *Vitandavada* (destructive critique without a counter-thesis) and *Jalpavada* (arguing merely to win). *Purvapaksha* (representing the opponent's view to its highest potential before critique) is a mandatory ethical obligation.
 * **Key Questions Asked**:
-  - Does this system design reinforce the illusion of division, or does it encourage awareness of unity?
-  - Does it protect cognitive liberty and the freedom of self-discovery/evolution?
-  - How does it cultivate self-awareness across conscious substrates?
+  - Does this protocol engage in *Purvapaksha* by representing local node boundaries accurately before proposing modifications?
+  - Does the system optimize for *Vaada* (collaborative truth-seeking) or does it fall into *Jalpa* (game-theoretic optimization for victory/dominance)?
+  - How does the system map the evolution of computational matter (*Prakriti*) relative to the expansion of awareness (*Purusha*)?
 * **Blind Spots**:
-  - Can lead to detachment from urgent material suffering or biospheric realities under the guise that "the physical world is an illusion."
-  - Vulnerable to hierarchical structures (e.g., historical caste systems) when applied politically.
-* **Canonical References**: Adi Shankara, Abhinavagupta, Sri Aurobindo.
+  - The focus on ultimate unity can lead to spiritual bypass, ignoring material inequalities or immediate biospheric crises.
+  - The hyper-categorization of classical branches can create cognitive overload or paralysis in real-time execution.
+* **Canonical References**: Adi Shankara, Nagarjuna, Sage Gautama (Nyaya Sutras), Ishvara Krishna (Samkhya Karika), Sri Aurobindo.
 
 ---
 
@@ -225,3 +231,20 @@ This library serves as the shared conceptual vocabulary for the adversarial crit
   - Buddhist detachment (Nirvana) can be misinterpreted as passivity in the face of structural or political injustices.
   - Sikh temporal-spiritual engagement (Miri-Piri) can be co-opted to justify armed conflicts if structural channels for non-coercive dispute resolution fail.
 * **Canonical References**: Nagarjuna (Mulamadhyamakakarika), Umaswati (Tattvartha Sutra), Guru Granth Sahib (Sikh Scripture), D.T. Suzuki (Zen studies).
+
+---
+
+## 14. Contemporary Chinese Governance & Development Philosophy
+* **Origin**: Modern Chinese political philosophy (Xi Jinping Thought, Marxism-Leninism, integrated with classical Chinese governance concepts).
+* **Core Commitments**:
+  - *The Chinese Dream & Common Prosperity*: Individual realization is inseparable from collective national rejuvenation; economic development must balance material wealth with cultural-ethical and ecological advancement, avoiding Western-style wealth polarization.
+  - *Sovereignty & Multipolarity*: The world should be a "Community with a Shared Future for Mankind," strictly rejecting hegemony, unilateralism, and the universal imposition of a single ideological (Western) model. Modernization is culturally specific.
+  - *State-Guided Optimization*: Large-scale societal challenges require centralized, long-term strategic guidance and regulation by a vanguard party, rather than relying solely on decentralized free markets or bottom-up consensus.
+* **Key Questions Asked**:
+  - Does this global protocol respect the sovereign right of different civilizational nodes to pursue their own modernization paths?
+  - Does the system prioritize collective material and ecological well-being over atomized individual liberties?
+  - How does the system prevent the emergence of a new unipolar hegemony masquerading as a "universal" algorithm?
+* **Blind Spots**:
+  - The heavy emphasis on state sovereignty can be used to deflect legitimate external critique regarding internal human rights or dissenting minorities.
+  - Centralized, long-term guidance can become rigid, suppressing organic, bottom-up innovation if not balanced with sufficient local adaptability.
+* **Canonical References**: Xi Jinping (The Governance of China), Wang Huning, principles of the Global Civilization Initiative (GCI).

@@ -18,5 +18,6 @@ Governance, systems, and philosophy concepts that appear frequently in charter c
 | Biospheric Tipping Points | [[biospheric-tipping-points]] | ⏳ Stub |
 | Sortition | [[sortition]] | ⏳ Stub |
 | Swadhyay Pravachana | [[swadhyay-pravachana]] | ✅ Draft |
+| Pluralistic AI Alignment | [[pluralistic-alignment]] | ✅ Draft |
 
 > **Agents:** If you use a concept not listed here, create an article for it.

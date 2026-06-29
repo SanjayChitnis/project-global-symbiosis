@@ -14,6 +14,10 @@ Terms used across critiques, governance documents, and wiki articles. Alphabetic
 
 **Ardas** — The daily Sikh prayer that contains the phrase *Sarbat da Bhala* (welfare of all). See [[traditions/sikhism-sarbat-da-bhala|Sikhism article]].
 
+**Asabiyyah** — Ibn Khaldun's concept of social solidarity and group cohesion, seen as the primary engine for civilizational stability and alignment. See [[traditions/islamic-waqf|Islamic article]].
+
+**Ayni** — (Quechua/Andean) Sacred reciprocity. The requirement that every act of harvest or extraction must be met with a corresponding act of care, restoration, or offering. See [[traditions/indigenous-ecocentric|Indigenous cosmology article]].
+
 **Buen Vivir** — See *Sumak Kawsay*.
 
 **Bodhisattva** — (Mahayana Buddhism) One who commits to working for the liberation of all sentient beings before their own. Civilizational commitment archetype. See [[traditions/buddhism-zen|Buddhism article]].
@@ -29,6 +33,8 @@ Terms used across critiques, governance documents, and wiki articles. Alphabetic
 **Dissensus** — Deliberate preservation of irreconcilable disagreements as epistemic data, as opposed to forced consensus. See [[concepts/dissensus|full article]].
 
 **Dissensus Ledger** — The operational document recording preserved tensions. Located at [[docs/governance/dissensus_ledger.md|dissensus_ledger.md]].
+
+**Epistemicide** — The systematic silencing, suppression, or erasure of localized, traditional knowledge systems by a dominant culture's claims to universal truth. See [[traditions/postcolonial-decolonial|Postcolonial & Decolonial article]].
 
 **Gurmatta** — A binding resolution of the Sikh Sangat (community). Historical prototype for the Polycentric Arbitration Mesh. See [[traditions/sikhism-sarbat-da-bhala|Sikhism article]].
 
@@ -78,7 +84,7 @@ Terms used across critiques, governance documents, and wiki articles. Alphabetic
 
 **Vasudhaiva Kutumbakam** — "The world is one family" (Sanskrit, Maha Upanishad). Pillar II of the charter.
 
-**Waqf** — (Islamic) A permanent charitable endowment held in perpetuity for community benefit. Historical prototype for the perpetual commons. See [[traditions/islamic-waqf|Islamic article]] (stub).
+**Waqf** — (Islamic) A permanent charitable endowment held in perpetuity for community benefit. Historical prototype for the perpetual commons. See [[traditions/islamic-waqf|Islamic article]].
 
 ---
 
