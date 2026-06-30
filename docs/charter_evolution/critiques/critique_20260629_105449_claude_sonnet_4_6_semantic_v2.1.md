@@ -8,24 +8,25 @@
 ```yaml
 run_metadata:
   model_id: "claude-sonnet-4-6"
-  prompt_version: "v2.1"
+  prompt_version: "v2.2"
   charter_version: "docs/charter_evolution/POLYCENTRIC_CHARTER_v1.0.md"
-  baseline_version: "v1.2"
+  baseline_version: "v1.0-polycentric"
   timestamp: "2026-06-29T10:54:49.496822"
   prior_critiques_ingested: ["none"]
-  epistemic_profiles_invoked:
-    - profile: "Western Analytical Rationalism"
+  profiles_invoked:
+    - name: "Western Analytical Rationalism"
       approximate_weight_pct: 30
-    - profile: "Ubuntu Philosophy"
+    - name: "African Ubuntu Philosophy & Lekgotla Governance"
       approximate_weight_pct: 20
-    - profile: "Non-Vedic Indic Traditions & Panths"
+    - name: "Non-Vedic Indic Traditions & Panths (Buddhism, Jainism, Sikhism)"
       approximate_weight_pct: 20
-    - profile: "Ecological Systems Science"
+    - name: "Ecological Systems Science"
       approximate_weight_pct: 20
-    - profile: "Critical Theory & Power Analysis"
+    - name: "Critical Theory & Power Analysis"
       approximate_weight_pct: 10
-  sections_included: [1, 2, 3, 4, 5, 6, 7, 8]
-  blocking_tensions_flagged: 2
+  blocking_tensions_flagged:
+    - "TENS-1"
+    - "TENS-2"
   new_profiles_suggested:
     - "none"
 ```

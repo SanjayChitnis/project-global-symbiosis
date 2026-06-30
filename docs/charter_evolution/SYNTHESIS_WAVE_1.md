@@ -1,7 +1,7 @@
 # Synthesis of Critique Wave 1
-* **Generated At**: 2026-06-29T10:55:09.885204
-* **Critiques Analyzed**: 1 (valid) / 0 (skipped â€” malformed)
-* **Total Blocking Tensions Flagged Across Wave**: 2
+* **Generated At**: 2026-06-30T09:58:56.752018
+* **Critiques Analyzed**: 4 (valid) / 0 (skipped â€” malformed)
+* **Total Blocking Tensions Flagged Across Wave**: 10
 
 ---
 
@@ -10,11 +10,20 @@
 
 | Epistemic Profile | Cumulative Weight | Share % |
 |-------------------|------------------|---------|
-| Western Analytical Rationalism | 30 | 30.0% |
-| Ubuntu Philosophy | 20 | 20.0% |
-| Non-Vedic Indic Traditions & Panths | 20 | 20.0% |
-| Ecological Systems Science | 20 | 20.0% |
-| Critical Theory & Power Analysis | 10 | 10.0% |
+| Game Theory & Incentive Structures | 50 | 12.5% |
+| Non-Vedic Indic Traditions & Panths (Buddhism, Jainism, Sikhism) | 40 | 10.0% |
+| Islamic Golden Age Sociology & Waqf Systems | 40 | 10.0% |
+| Phenomenology & Embodied Cognition | 35 | 8.8% |
+| Western Analytical Rationalism | 30 | 7.5% |
+| Dharmic Open Philosophy & Epistemology | 30 | 7.5% |
+| East Asian Tianxia/Taoist Balance | 30 | 7.5% |
+| Critical Theory & Power Analysis | 25 | 6.2% |
+| Indigenous Ecocentric Cosmologies | 25 | 6.2% |
+| African Ubuntu Philosophy & Lekgotla Governance | 20 | 5.0% |
+| Ecological Systems Science | 20 | 5.0% |
+| Contemporary Chinese Governance & Development Philosophy | 20 | 5.0% |
+| Postcolonial & Decolonial Critique | 20 | 5.0% |
+| Transhumanist / AI Safety Perspectives | 15 | 3.8% |
 
 > [!WARNING]
 > Any profile with **< 10% share** is under-represented and should be explicitly tasked to a model in the next wave.

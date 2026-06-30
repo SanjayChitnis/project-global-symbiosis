@@ -1,4 +1,4 @@
----
+```yaml
 run_metadata:
   model_id: "gemini_3_1_pro"
   timestamp: "2026-06-29T13:36:38Z"
@@ -16,7 +16,7 @@ run_metadata:
     - "TENS-3"
     - "TENS-4"
   prior_critiques_ingested: ["critique_20260629_105449_claude_sonnet_4_6_semantic_v2.1.md", "critique_20260629_gemini_3_5_flash_cultural_coherence_v2.1.md"]
----
+```
 
 # Labeled Critique Output
 

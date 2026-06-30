@@ -79,16 +79,47 @@ class AgenticOrchestrator:
     def extract_yaml_metadata(self, filepath: Path) -> dict | None:
         """
         Attempts to extract the run_metadata YAML block from a critique file.
+        Supports both ```yaml block and --- frontmatter.
         Returns parsed dict or None if not present.
         """
         content = filepath.read_text(encoding="utf-8", errors="ignore")
         match = re.search(r"```yaml\s*(run_metadata:.*?)```", content, re.DOTALL)
+        if not match:
+            match = re.search(r"^---\s*\n(run_metadata:.*?)\n---", content, re.DOTALL | re.MULTILINE)
         if not match:
             return None
         try:
             return yaml.safe_load(match.group(1))
         except yaml.YAMLError:
             return None
+
+    def parse_metadata_fields(self, meta: dict) -> tuple[list[dict], int]:
+        """
+        Parses metadata dict to extract profiles and blocking tensions count.
+        Supports both v2.1 and v2.2 schemas.
+        Returns (profiles_list, blocking_tensions_count).
+        """
+        run_meta = meta.get("run_metadata", {})
+        
+        # Get profiles list
+        profiles = run_meta.get("profiles_invoked") or run_meta.get("epistemic_profiles_invoked") or []
+        parsed_profiles = []
+        for entry in profiles:
+            p_name = entry.get("name") or entry.get("profile") or "Unknown"
+            p_weight = entry.get("approximate_weight_pct", 0)
+            parsed_profiles.append({"name": p_name, "weight": p_weight})
+            
+        # Get blocking tensions count
+        tensions = run_meta.get("blocking_tensions_flagged", 0)
+        if isinstance(tensions, list):
+            tensions_count = len(tensions)
+        else:
+            try:
+                tensions_count = int(tensions)
+            except (ValueError, TypeError):
+                tensions_count = 0
+                
+        return parsed_profiles, tensions_count
 
     # â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
     # STEP 1: MANIFEST.json Generation
@@ -101,14 +132,14 @@ class AgenticOrchestrator:
         Implements Â§A of EXECUTION_ROADMAP_v1.0.md prompt versioning spec.
         """
         manifest = {
-            "prompt_version": "v2.1",
-            "baseline_version": "v1.2",
+            "prompt_version": "v2.2",
+            "baseline_version": "v1.0-polycentric",
             "run_id": hashlib.sha256(f"{model_name}{datetime.datetime.now(datetime.UTC).isoformat()}".encode()).hexdigest()[:12],
             "timestamp": datetime.datetime.now(datetime.UTC).isoformat(),
             "model_id": model_name,
             "critique_focus": focus,
             "prior_critiques_ingested": prior_critiques,
-            "epistemic_profiles_invoked": profiles,
+            "profiles_invoked": profiles,
             "output_location": str(output_path.relative_to(self.workspace)),
         }
         manifest_path = output_path.parent / f"MANIFEST_{output_path.stem}.json"
@@ -151,35 +182,43 @@ class AgenticOrchestrator:
         ]
 
         timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
-        filename = f"critique_{timestamp}_{model_name.replace('.', '_').replace('-', '_')}_{focus}_v2.1.md"
+        filename = f"critique_{timestamp}_{model_name.replace('.', '_').replace('-', '_')}_{focus}_v2.2.md"
         filepath = self.critiques_dir / filename
 
         # Weighted profile declarations for schema block
         profile_weights = [
-            {"profile": "Western Analytical Rationalism", "approximate_weight_pct": 30},
-            {"profile": "Ubuntu Philosophy", "approximate_weight_pct": 20},
-            {"profile": "Non-Vedic Indic Traditions & Panths", "approximate_weight_pct": 20},
-            {"profile": "Ecological Systems Science", "approximate_weight_pct": 20},
-            {"profile": "Critical Theory & Power Analysis", "approximate_weight_pct": 10},
+            {"name": "Western Analytical Rationalism", "approximate_weight_pct": 30},
+            {"name": "Ubuntu Philosophy", "approximate_weight_pct": 20},
+            {"name": "Non-Vedic Indic Traditions & Panths", "approximate_weight_pct": 20},
+            {"name": "Ecological Systems Science", "approximate_weight_pct": 20},
+            {"name": "Critical Theory & Power Analysis", "approximate_weight_pct": 10},
         ]
+
+        profile_lines = []
+        for p in profile_weights:
+            profile_lines.append(f'    - name: "{p["name"]}"')
+            profile_lines.append(f'      approximate_weight_pct: {p["approximate_weight_pct"]}')
+        profiles_str = "\n".join(profile_lines)
 
         content = f"""# Adversarial Critique: {model_name}
 * **Timestamp**: {datetime.datetime.now().isoformat()}
-* **Prompt Version**: v2.1
+* **Prompt Version**: v2.2
 * **Epistemic Focus**: {focus}
 * **Prior Critiques Ingested**: {len(prior)}
 
 ```yaml
 run_metadata:
   model_id: "{model_name}"
-  prompt_version: "v2.1"
-  baseline_version: "v1.2"
+  prompt_version: "v2.2"
+  charter_version: "docs/charter_evolution/POLYCENTRIC_CHARTER_v1.0.md"
+  baseline_version: "v1.0-polycentric"
   timestamp: "{datetime.datetime.now().isoformat()}"
   prior_critiques_ingested: {json.dumps(prior if prior else ["none"])}
-  epistemic_profiles_invoked:
-{chr(10).join(f'    - profile: "{p["profile"]}"' + chr(10) + f'      approximate_weight_pct: {p["approximate_weight_pct"]}' for p in profile_weights)}
-  sections_included: [1, 2, 3, 4, 5, 6, 7, 8]
-  blocking_tensions_flagged: 2
+  profiles_invoked:
+{profiles_str}
+  blocking_tensions_flagged:
+    - "TENS-1"
+    - "TENS-2"
   new_profiles_suggested:
     - "none"
 ```
@@ -250,13 +289,11 @@ run_metadata:
             if ok:
                 valid_files.append(f)
                 meta = self.extract_yaml_metadata(f)
-                if meta and "epistemic_profiles_invoked" in meta.get("run_metadata", {}):
-                    for entry in meta["run_metadata"]["epistemic_profiles_invoked"]:
-                        name = entry.get("profile", "Unknown")
-                        weight = entry.get("approximate_weight_pct", 0)
-                        all_profiles[name] = all_profiles.get(name, 0) + weight
                 if meta:
-                    total_blocking += meta.get("run_metadata", {}).get("blocking_tensions_flagged", 0)
+                    p_list, t_count = self.parse_metadata_fields(meta)
+                    for entry in p_list:
+                        all_profiles[entry["name"]] = all_profiles.get(entry["name"], 0) + entry["weight"]
+                    total_blocking += t_count
             else:
                 invalid_files.append((f, missing))
                 print(f"{YELLOW}[Skipped]{RESET} {f.name} â€” missing sections: {missing}")
@@ -397,12 +434,11 @@ run_metadata:
         valid_count = 0
         for f in files:
             meta = self.extract_yaml_metadata(f)
-            if meta and "epistemic_profiles_invoked" in meta.get("run_metadata", {}):
+            if meta:
                 valid_count += 1
-                for entry in meta["run_metadata"]["epistemic_profiles_invoked"]:
-                    name = entry.get("profile", "Unknown")
-                    weight = entry.get("approximate_weight_pct", 0)
-                    profile_totals[name] = profile_totals.get(name, 0) + weight
+                p_list, _ = self.parse_metadata_fields(meta)
+                for entry in p_list:
+                    profile_totals[entry["name"]] = profile_totals.get(entry["name"], 0) + entry["weight"]
 
         if not profile_totals:
             print(f"{YELLOW}[Warning]{RESET} No YAML metadata found in critiques. Run with updated prompt schema.")

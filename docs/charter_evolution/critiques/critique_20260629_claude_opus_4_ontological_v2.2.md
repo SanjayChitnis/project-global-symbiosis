@@ -1,4 +1,4 @@
----
+```yaml
 run_metadata:
   model_id: "claude-opus-4-thinking"
   timestamp: "2026-06-29T15:47:00+05:30"
@@ -6,13 +6,13 @@ run_metadata:
   charter_version: "docs/charter_evolution/POLYCENTRIC_CHARTER_v1.0.md"
   baseline_version: "v1.0-polycentric"
   profiles_invoked:
-    - name: "Dharmic Open Philosophy & Epistemology (Samkhya-Nyaya focus)"
+    - name: "Dharmic Open Philosophy & Epistemology"
       approximate_weight_pct: 30
     - name: "Contemporary Chinese Governance & Development Philosophy"
       approximate_weight_pct: 20
-    - name: "Non-Vedic Indic Traditions & Panths (Sikhism / Miri-Piri focus)"
+    - name: "Non-Vedic Indic Traditions & Panths (Buddhism, Jainism, Sikhism)"
       approximate_weight_pct: 20
-    - name: "Islamic Golden Age Sociology & Waqf Systems (Asabiyyah focus)"
+    - name: "Islamic Golden Age Sociology & Waqf Systems"
       approximate_weight_pct: 15
     - name: "Game Theory & Incentive Structures"
       approximate_weight_pct: 15
@@ -24,7 +24,7 @@ run_metadata:
     - "critique_20260629_105449_claude_sonnet_4_6_semantic_v2.1.md"
     - "critique_20260629_gemini_3_5_flash_cultural_coherence_v2.1.md"
     - "critique_20260629_gemini_3_1_pro_semantic_and_temporal_v2.2.md"
----
+```
 
 # Adversarial Critique: claude-opus-4-thinking
 

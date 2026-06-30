@@ -8,25 +8,27 @@
 ```yaml
 run_metadata:
   model_id: "gemini-3-5-flash"
-  prompt_version: "v2.1"
+  prompt_version: "v2.2"
   charter_version: "docs/charter_evolution/POLYCENTRIC_CHARTER_v1.0.md"
-  baseline_version: "v1.2"
+  baseline_version: "v1.0-polycentric"
   timestamp: "2026-06-29T12:35:00+05:30"
   prior_critiques_ingested:
     - "critique_20260629_105449_claude_sonnet_4_6_semantic_v2.1.md"
-  epistemic_profiles_invoked:
-    - profile: "Indigenous Ecocentric Cosmologies"
+  profiles_invoked:
+    - name: "Indigenous Ecocentric Cosmologies"
       approximate_weight_pct: 25
-    - profile: "Islamic Golden Age Sociology & Waqf Systems"
+    - name: "Islamic Golden Age Sociology & Waqf Systems"
       approximate_weight_pct: 25
-    - profile: "Postcolonial & Decolonial Critique"
+    - name: "Postcolonial & Decolonial Critique"
       approximate_weight_pct: 20
-    - profile: "Critical Theory & Power Analysis"
+    - name: "Critical Theory & Power Analysis"
       approximate_weight_pct: 15
-    - profile: "Transhumanist / AI Safety Perspectives"
+    - name: "Transhumanist / AI Safety Perspectives"
       approximate_weight_pct: 15
-  sections_included: [1, 2, 3, 4, 5, 6, 7, 8]
-  blocking_tensions_flagged: 3
+  blocking_tensions_flagged:
+    - "TENS-1"
+    - "TENS-2"
+    - "TENS-4"
   new_profiles_suggested:
     - "none"
 ```
