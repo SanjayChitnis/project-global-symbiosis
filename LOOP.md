@@ -36,6 +36,27 @@ Before writing new critiques, synthesis logs, or draft proposals, the agent must
 3. **Canonical Profile Review:** Check `/docs/charter_evolution/epistemic_profiles/profiles.md` to ensure correct alignment with target knowledge traditions.
 4. **Literature Lookup (SOTA Verification):** When refining axioms or adding guardrails (e.g., biospheric limits or data encryption rules), query scientific preprints, complexity theory papers, or cultural sociology references (using tools like Europe PMC, OpenAlex, arXiv) to ensure the concepts are grounded in rigorous academic literature rather than superficial definitions.
 
+
+---
+
+## 💡 CONSTRUCTIVE BRAINSTORMING PROTOCOL
+
+To move beyond purely negative adversarial analysis, **every agent and human collaborator must conduct a constructive brainstorming step after research and before finalizing critiques.**
+
+During this phase, agents synthesize their research findings into positive additions, structural improvements, and proactive risk mitigation strategies to refine the intent and the charter.
+
+### Brainstorming Checklist:
+1. **Identify Positive Potentials:** What architectural features, governance roles, or systemic rules could turn the identified vulnerabilities into strengths?
+2. **Formulate Nyaya Proposals:** Draft concrete proposals using the **Panchavayava** (five-part Nyaya syllogism) structure:
+   - *Pratijna* (Proposition)
+   - *Hetu* (Reason)
+   - *Udaharana* (Example)
+   - *Upanaya* (Application)
+   - *Nigamana* (Conclusion)
+3. **Save Suggestions:** Write a separate brainstorming proposal file to the `/docs/charter_evolution/brainstorming/` directory following the naming convention:
+   `brainstorming_[YYYYMMDD]_[MODEL_OR_EXPERT]_[FOCUS]_v[PROMPT_VERSION].md`
+4. **Update the Index:** Add a row to the table in [docs/charter_evolution/brainstorming/README.md](docs/charter_evolution/brainstorming/README.md) listing the key proposals generated during the session.
+
 ---
 
 ## 🔁 THE SIX-STEP EVOLUTION SPRINT CYCLE
@@ -104,7 +125,7 @@ This loop operationalizes the phases defined in [EXECUTION_ROADMAP_v1.0.md](docs
 | Loop Step | ROADMAP Phase / Milestone | Key Deliverable |
 |-----------|---------------------------|-----------------|
 | **Sprint Planning** | Sprint Kickoff | Target Backlog & Model Roster |
-| Step 1: Critique Wave | Phase 2 (§2.1, §2.2) | critique files + `MANIFEST.json` per run |
+| Step 1: Critique & Brainstorming Wave | Phase 2 (§2.1, §2.2) | critique files + brainstorming logs + `MANIFEST.json` per run |
 | Step 2: Synthesis | Phase 2 (§2.3) | `SYNTHESIS_WAVE_N.md` + Epistemic Balance Sheet |
 | Step 2.5: Emergent Profile Check | Phase 2 (new) | Profile clustering audit — are unlisted profiles forming? |
 | Step 3: Polycentric Arbitration | Phase 3 (§3.1, §3.2) | `DELIBERATION_LOG_WAVE_N.md` |
@@ -144,12 +165,16 @@ Each critique wave requires at least **four model roles**. Assign models before 
     4.  Human Domain Experts review the sprint backlog and offer initial guidance focus areas.
 *   **Output**: Updated `project-state.md` containing the active Sprint Goal (with academic references), assigned tasks, and literature checked.
 
-### Step 1: Critique Wave
-* **Context Ingestion Requirement:** The executing agent must read all prior critique files in `docs/charter_evolution/critiques/`, consult the [Literature Survey](docs/research/LITERATURE_SURVEY.md), and **actively perform fresh research** on new relevant concepts using literature lookup tools. This ensures the critique introduces novel academic frameworks and continuously updates the project's literature survey and `wiki/` with newly discovered prior art.
-* **Action:** Launch AI agents (via different IDEs or the orchestrator script) activating the workspace `charter-critiquer` skill.
-* **Naming Output:** `docs/charter_evolution/critiques/critique_[YYYYMMDD]_[MODEL]_[FOCUS]_v2.2.md`.
+### Step 1: Critique & Brainstorming Wave
+* **Context Ingestion Requirement:** The executing agent must read all prior critique files in `docs/charter_evolution/critiques/` and brainstorming logs in `docs/charter_evolution/brainstorming/`, consult the [Literature Survey](docs/research/LITERATURE_SURVEY.md), and **actively perform fresh research** on new relevant concepts using literature lookup tools. This ensures the critique and brainstorming logs introduce novel academic frameworks and continuously update the project's literature survey, `wiki/`, and brainstorming proposal repository.
+* **Action:** 
+    1. Launch AI agents (via different IDEs or the orchestrator script) activating the workspace `charter-critiquer` skill to generate critiques.
+    2. Conduct a constructive brainstorming session following the research step to propose positive extensions, alternatives, or mitigations.
+* **Naming Output:** 
+    - Critique: `docs/charter_evolution/critiques/critique_[YYYYMMDD]_[MODEL]_[FOCUS]_v2.2.md`
+    - Brainstorming: `docs/charter_evolution/brainstorming/brainstorming_[YYYYMMDD]_[MODEL]_[FOCUS]_v[PROMPT_VERSION].md`
 * **Execution Command:** `python scripts/agentic_orchestrator.py pilot --model [MODEL_NAME] --focus [FOCUS]`
-* **Human Task**: Human Initiator launches model sessions; Domain Experts check metadata formatting.
+* **Human Task**: Human Initiator launches model sessions; Domain Experts check metadata and brainstorming log formatting.
 
 ### Step 2: Synthesis
 * **Context Ingestion Requirement:** The synthesis engine must analyze all current wave critiques and cross-reference them with the previous wave's synthesis (e.g. `SYNTHESIS_WAVE_N-1.md`) to verify if past issues are persisting or evolving.
