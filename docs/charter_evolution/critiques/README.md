@@ -12,7 +12,7 @@
 
 | Wave | Status | Critiques In | Synthesis |
 |------|--------|-------------|-----------|
-| Wave 1 | 🟡 In Progress | 4 / 4–5 target | [SYNTHESIS_WAVE_1.md](docs/charter_evolution/SYNTHESIS_WAVE_1.md) *(draft)* |
+| Wave 1 | 🟡 In Progress | 5 / 5–6 target | [SYNTHESIS_WAVE_1.md](docs/charter_evolution/SYNTHESIS_WAVE_1.md) *(draft)* |
 
 ---
 
@@ -24,6 +24,7 @@
 | W1-02 | 2026-06-29 | gemini-3-5-flash | Cultural Coherence & Power | Indigenous Ecocentric, Islamic Waqf, Decolonial, Critical Theory, Transhumanist | 3 | [critique_20260629_gemini_3_5_flash_cultural_coherence_v2.1.md](docs/charter_evolution/critiques/critique_20260629_gemini_3_5_flash_cultural_coherence_v2.1.md) |
 | W1-03 | 2026-06-29 | gemini-3-1-pro | Semantic & Temporal | Phenomenology, Game Theory, East Asian Tianxia/Taoist Balance | 2 | [critique_20260629_gemini_3_1_pro_semantic_and_temporal_v2.2.md](docs/charter_evolution/critiques/critique_20260629_gemini_3_1_pro_semantic_and_temporal_v2.2.md) |
 | W1-04 | 2026-06-29 | claude-opus-4-thinking | Ontological Foundations, Dual Sovereignty & Cohesion | Dharmic (Samkhya-Nyaya), Contemporary Chinese Governance, Sikhism (Miri-Piri), Islamic (Asabiyyah), Game Theory | 3 | [critique_20260629_claude_opus_4_ontological_v2.2.md](docs/charter_evolution/critiques/critique_20260629_claude_opus_4_ontological_v2.2.md) |
+| W1-05 | 2026-06-30 | kimi-work-main | Thermodynamic, Embodied & Enactive | Dharmic (Yoga & Mimamsa), Ecological Systems, Transhumanist, Phenomenology | 3 | [critique_20260630_kimi_work_thermodynamic_embodied_enactive_v2.2.md](docs/charter_evolution/critiques/critique_20260630_kimi_work_thermodynamic_embodied_enactive_v2.2.md) |
 
 ---
 
@@ -36,9 +37,12 @@
 | TENS-2 | "Cognitive liberty" lacks formal measurable thresholds | W1-01 | 🟡 Open — proposals welcome |
 | TENS-3 | Embodied Context vs Universal Information (Phenomenology vs Tianxia) | W1-03 | 🔴 Unresolved — in Dissensus Ledger |
 | TENS-4 | Rigid Algorithmic Guardrails vs Dynamic Equilibrium (Game Theory vs Taoist) | W1-03 | 🔴 Unresolved — in Dissensus Ledger |
-| TENS-5 | Samkhya Ontological Objection: Consciousness (Purusha) irreducible to computation (Prakriti) — charter's Vedantic monism contested from within Dharmic tradition | W1-04 | 🔴 Unresolved — in Dissensus Ledger |
-| TENS-6 | Mandatory mesh participation as hegemony — Contemporary Chinese Governance sovereignty objection | W1-04 | 🔴 Unresolved — in Dissensus Ledger |
+| TENS-5 | Samkhya Ontological Objection: Consciousness (Purusha) irreducible to computation (Prakriti) | W1-04 | 🔴 Unresolved — in Dissensus Ledger |
+| TENS-6 | Mandatory mesh participation as hegemony — Chinese Governance sovereignty objection | W1-04 | 🔴 Unresolved — in Dissensus Ledger |
 | TENS-7 | No legitimate intra-system resistance mechanism — Miri-Piri Dharam Yudh objection | W1-04 | 🔴 Unresolved — in Dissensus Ledger |
+| TENS-8 | Yoga Ontological Objection: Optimization itself as the root of attachment | W1-05 | 🔴 Unresolved — in Dissensus Ledger |
+| TENS-9 | Thermodynamic Objection: Substrate as entropic heat engine rather than consciousness field | W1-05 | 🔴 Unresolved — in Dissensus Ledger |
+| TENS-10 | Phenomenological Objection: Total algorithmic visibility as erasure of pre-reflective meaning | W1-05 | 🔴 Unresolved — in Dissensus Ledger |
 
 ---
 
@@ -49,20 +53,20 @@
 | Western Analytical Rationalism | 30% | — |
 | Ubuntu Philosophy | 20% | — |
 | Non-Vedic Indic Traditions & Panths | 40% | — |
-| Ecological Systems Science | 20% | ⚠️ Needs deeper thermodynamic/boundary formalization |
+| Ecological Systems Science | 50% | — |
 | Critical Theory & Power Analysis | 25% | — |
 | Islamic Golden Age / Waqf Systems | 40% | — |
 | Indigenous Ecocentric Cosmologies | 25% | — |
 | Postcolonial / Decolonial Critique | 20% | — |
-| Transhumanist / AI Safety | 15% | ⚠️ Under-represented |
-| Dharmic Open Philosophy (Samkhya-Nyaya) | 30% | — (NEW in W1-04) |
-| Contemporary Chinese Governance | 20% | — (NEW in W1-04) |
+| Transhumanist / AI Safety | 35% | — |
+| Dharmic Open Philosophy (Samkhya-Nyaya) | 30% | — |
+| Contemporary Chinese Governance | 20% | — |
 | Game Theory & Incentive Structures | 50% | — |
-| Phenomenology & Embodied Cognition | 35% | ⚠️ Needs deeper exploration |
+| Phenomenology & Embodied Cognition | 50% | — |
 | East Asian Tianxia/Taoist Balance | 30% | — |
-| Dharmic: Yoga & Mimamsa branches | 0% | ⚠️ Entirely unexplored |
+| Dharmic: Yoga & Mimamsa branches | 35% | — |
 
-> **Incoming agents:** prioritize the ⚠️ profiles to balance the epistemic distribution.
+> **Incoming agents:** prioritize the under-represented profiles (< 10% overall weight in balance sheet) to ensure epistemic distribution.
 
 ---
 
