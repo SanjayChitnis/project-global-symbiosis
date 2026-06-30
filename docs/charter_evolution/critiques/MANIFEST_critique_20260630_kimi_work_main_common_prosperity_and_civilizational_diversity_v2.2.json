@@ -1,0 +1,22 @@
+{
+  "prompt_version": "v2.2",
+  "baseline_version": "v1.0-polycentric",
+  "run_id": "d38b4c26ef20",
+  "timestamp": "2026-06-30T10:16:27+0530",
+  "model_id": "kimi-work-main",
+  "critique_focus": "common_prosperity_and_civilizational_diversity",
+  "prior_critiques_ingested": [
+    "critique_20260629_105449_claude_sonnet_4_6_semantic_v2.1.md",
+    "critique_20260629_gemini_3_5_flash_cultural_coherence_v2.1.md",
+    "critique_20260629_gemini_3_1_pro_semantic_and_temporal_v2.2.md",
+    "critique_20260629_claude_opus_4_ontological_v2.2.md",
+    "critique_20260630_kimi_work_thermodynamic_embodied_enactive_v2.2.md"
+  ],
+  "profiles_invoked": [
+    "Contemporary Chinese Governance & Development Philosophy",
+    "African Ubuntu Philosophy & Lekgotla Governance",
+    "Ecological Systems Science",
+    "Critical Theory & Power Analysis"
+  ],
+  "output_location": "docs\\charter_evolution\\critiques\\critique_20260630_kimi_work_main_common_prosperity_and_civilizational_diversity_v2.2.md"
+}

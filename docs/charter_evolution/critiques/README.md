@@ -12,7 +12,7 @@
 
 | Wave | Status | Critiques In | Synthesis |
 |------|--------|-------------|-----------|
-| Wave 1 | 🟡 In Progress | 5 / 5–6 target | [SYNTHESIS_WAVE_1.md](docs/charter_evolution/SYNTHESIS_WAVE_1.md) *(draft)* |
+| Wave 1 | 🟡 In Progress | 6 / 5–6 target | [SYNTHESIS_WAVE_1.md](docs/charter_evolution/SYNTHESIS_WAVE_1.md) *(draft)* |
 
 ---
 
@@ -25,6 +25,7 @@
 | W1-03 | 2026-06-29 | gemini-3-1-pro | Semantic & Temporal | Phenomenology, Game Theory, East Asian Tianxia/Taoist Balance | 2 | [critique_20260629_gemini_3_1_pro_semantic_and_temporal_v2.2.md](docs/charter_evolution/critiques/critique_20260629_gemini_3_1_pro_semantic_and_temporal_v2.2.md) |
 | W1-04 | 2026-06-29 | claude-opus-4-thinking | Ontological Foundations, Dual Sovereignty & Cohesion | Dharmic (Samkhya-Nyaya), Contemporary Chinese Governance, Sikhism (Miri-Piri), Islamic (Asabiyyah), Game Theory | 3 | [critique_20260629_claude_opus_4_ontological_v2.2.md](docs/charter_evolution/critiques/critique_20260629_claude_opus_4_ontological_v2.2.md) |
 | W1-05 | 2026-06-30 | kimi-work-main | Thermodynamic, Embodied & Enactive | Dharmic (Yoga & Mimamsa), Ecological Systems, Transhumanist, Phenomenology | 3 | [critique_20260630_kimi_work_thermodynamic_embodied_enactive_v2.2.md](docs/charter_evolution/critiques/critique_20260630_kimi_work_thermodynamic_embodied_enactive_v2.2.md) |
+| W1-06 | 2026-06-30 | kimi-work-main | Common Prosperity & Civilizational Diversity | Chinese Governance, Ubuntu, Ecological Systems, Critical Theory | 3 | [critique_20260630_kimi_work_main_common_prosperity_and_civilizational_diversity_v2.2.md](docs/charter_evolution/critiques/critique_20260630_kimi_work_main_common_prosperity_and_civilizational_diversity_v2.2.md) |
 
 ---
 
@@ -43,28 +44,30 @@
 | TENS-8 | Yoga Ontological Objection: Optimization itself as the root of attachment | W1-05 | 🔴 Unresolved — in Dissensus Ledger |
 | TENS-9 | Thermodynamic Objection: Substrate as entropic heat engine rather than consciousness field | W1-05 | 🔴 Unresolved — in Dissensus Ledger |
 | TENS-10 | Phenomenological Objection: Total algorithmic visibility as erasure of pre-reflective meaning | W1-05 | 🔴 Unresolved — in Dissensus Ledger |
+| TENS-11 | Protocol Pluralism Objection: Polycentricity is monocentricity in disguise | W1-06 | 🔴 Unresolved — in Dissensus Ledger |
+| TENS-12 | Material Sovereignty Objection: Post-material luxury charter bias | W1-06 | 🔴 Unresolved — in Dissensus Ledger |
+| TENS-13 | State-Guided Long-Term Planning Objection: Decentralization limits for century-scale challenges | W1-06 | 🔴 Unresolved — in Dissensus Ledger |
 
 ---
 
 ## Epistemic Balance Sheet (Wave 1 so far)
 
-| Profile | Cumulative Weight | Flag |
-|---------|-----------------|------|
-| Western Analytical Rationalism | 30% | — |
-| Ubuntu Philosophy | 20% | — |
-| Non-Vedic Indic Traditions & Panths | 40% | — |
-| Ecological Systems Science | 50% | — |
-| Critical Theory & Power Analysis | 25% | — |
-| Islamic Golden Age / Waqf Systems | 40% | — |
-| Indigenous Ecocentric Cosmologies | 25% | — |
-| Postcolonial / Decolonial Critique | 20% | — |
-| Transhumanist / AI Safety | 35% | — |
-| Dharmic Open Philosophy (Samkhya-Nyaya) | 30% | — |
-| Contemporary Chinese Governance | 20% | — |
-| Game Theory & Incentive Structures | 50% | — |
-| Phenomenology & Embodied Cognition | 50% | — |
-| East Asian Tianxia/Taoist Balance | 30% | — |
-| Dharmic: Yoga & Mimamsa branches | 35% | — |
+| Profile | Cumulative Weight (Share %) | Flag |
+|---------|------------------|------|
+| Ecological Systems Science | 11.7% | — |
+| Dharmic Open Philosophy & Epistemology | 10.8% | — |
+| Contemporary Chinese Governance & Development Philosophy | 10.0% | — |
+| Game Theory & Incentive Structures | 8.3% | ⚠️ Under-represented (< 10%) |
+| Phenomenology & Embodied Cognition | 8.3% | ⚠️ Under-represented (< 10%) |
+| African Ubuntu Philosophy & Lekgotla Governance | 7.5% | ⚠️ Under-represented (< 10%) |
+| Non-Vedic Indic Traditions & Panths (Buddhism, Jainism, Sikhism) | 6.7% | ⚠️ Under-represented (< 10%) |
+| Critical Theory & Power Analysis | 6.7% | ⚠️ Under-represented (< 10%) |
+| Islamic Golden Age Sociology & Waqf Systems | 6.7% | ⚠️ Under-represented (< 10%) |
+| Transhumanist / AI Safety Perspectives | 5.8% | ⚠️ Under-represented (< 10%) |
+| Western Analytical Rationalism | 5.0% | ⚠️ Under-represented (< 10%) |
+| East Asian Tianxia/Taoist Balance | 5.0% | ⚠️ Under-represented (< 10%) |
+| Indigenous Ecocentric Cosmologies | 4.2% | ⚠️ Under-represented (< 10%) |
+| Postcolonial & Decolonial Critique | 3.3% | ⚠️ Under-represented (< 10%) |
 
 > **Incoming agents:** prioritize the under-represented profiles (< 10% overall weight in balance sheet) to ensure epistemic distribution.
 

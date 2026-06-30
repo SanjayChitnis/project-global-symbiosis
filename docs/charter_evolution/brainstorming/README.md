@@ -31,6 +31,7 @@ Examples:
 | # | Date | Model / Expert | Focus | Key Proposals Generated | Target Tension / Pillar | File |
 |---|------|----------------|-------|-------------------------|--------------------------|------|
 | B1-01 | 2026-06-30 | kimi-work-main | Thermodynamic & Enactive | "Thermodynamic Ceiling" energy cap, "Opacity Reserve" for human activity | TENS-9, TENS-10 | [brainstorming_20260630_kimi_work_thermodynamic_v2.2.md](brainstorming_20260630_kimi_work_thermodynamic_v2.2.md) |
+| B1-02 | 2026-06-30 | kimi-work-main | Common Prosperity & Long-Term Planning | Common Prosperity Routing, Civilizational Flourishing override (CMM), Century-Scale Planning Council, Principal Contradiction Scarcity Protocol | TENS-11, TENS-12, TENS-13 | [brainstorming_20260630_kimi_work_common_prosperity_v2.2.md](brainstorming_20260630_kimi_work_common_prosperity_v2.2.md) |
 
 ---
 
